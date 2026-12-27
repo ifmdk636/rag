@@ -1,0 +1,2882 @@
+[
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "Bagaimana cara mereset password akun saya?",
+    "input": "",
+    "output": "Untuk mereset password, silakan klik menu 'Lupa Password' di halaman login, masukkan email yang terdaftar, lalu buka tautan reset yang dikirimkan ke email Anda. Perlu diperhatikan bahwa tautan tersebut berlaku selama 30 menit."
+  },
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "Min, saya lupa kata sandi akun, gimana cara gantinya ya?",
+    "input": "",
+    "output": "Silakan klik 'Lupa Password' di halaman login, masukkan email terdaftar Anda, lalu buka tautan reset yang dikirim lewat email. Tautan reset password berlaku selama 30 menit."
+  },
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "reset password akun",
+    "input": "",
+    "output": "Klik 'Lupa Password' di halaman login, masukkan email terdaftar, lalu buka tautan reset yang dikirim ke email. Tautan berlaku 30 menit."
+  },
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "Kok nggak bisa masuk ya soalnya lupa pw, solusinya apa?",
+    "input": "",
+    "output": "Jangan khawatir, Anda bisa reset password dengan mengklik 'Lupa Password' di halaman login. Masukkan email terdaftar Anda, lalu buka tautan reset yang dikirim. Tautan berlaku selama 30 menit."
+  },
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "Link reset password yang masuk ke email berlaku berapa lama?",
+    "input": "",
+    "output": "Tautan reset password yang dikirim ke email berlaku selama 30 menit. Jika sudah lewat, silakan ajukan ulang lewat menu 'Lupa Password' di halaman login."
+  },
+  {
+    "kb_id": "KB001",
+    "kategori": "Akun",
+    "judul": "Cara reset password",
+    "instruction": "Kalau mau ubah password karena lupa, langkah-langkahnya apa saja?",
+    "input": "",
+    "output": "Langkah-langkahnya adalah klik 'Lupa Password' di halaman login, masukkan email yang terdaftar pada akun Anda, lalu buka tautan reset yang dikirimkan. Pastikan Anda membukanya sebelum 30 menit karena tautan memiliki batas waktu tersebut."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "Mengapa akun saya tiba-tiba terkunci?",
+    "input": "",
+    "output": "Akun akan terkunci otomatis setelah 5 kali salah memasukkan password. Anda dapat menunggu 15 menit untuk mencoba kembali atau menghubungi IT Helpdesk."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "Akun gw ke-lock nih gara-gara salah password terus, harus gimana?",
+    "input": "",
+    "output": "Akun otomatis terkunci setelah 5 kali salah password. Silakan tunggu 15 menit lalu coba login kembali, atau hubungi IT Helpdesk untuk bantuan lebih lanjut."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "akun terkunci salah password",
+    "input": "",
+    "output": "Akun terkunci otomatis setelah 5 kali salah password. Tunggu 15 menit atau hubungi IT Helpdesk."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "Berapa lama akun terkunci setelah salah memasukkan kata sandi?",
+    "input": "",
+    "output": "Setelah 5 kali salah password, akun akan terkunci otomatis. Anda perlu menunggu 15 menit sebelum dapat mencoba kembali, atau dapat menghubungi IT Helpdesk."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "Saya salah ketik password beberapa kali sampai tidak bisa login, apa yang harus dilakukan?",
+    "input": "",
+    "output": "Jika akun terkunci karena 5 kali salah password, silakan tunggu selama 15 menit lalu coba login kembali. Bila masih terkendala, silakan hubungi IT Helpdesk."
+  },
+  {
+    "kb_id": "KB002",
+    "kategori": "Akun",
+    "judul": "Akun terkunci",
+    "instruction": "Siapa yang harus dihubungi jika akun saya terkunci?",
+    "input": "",
+    "output": "Jika akun terkunci otomatis setelah 5 kali salah password, Anda bisa menunggu 15 menit atau langsung menghubungi IT Helpdesk."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "Bagaimana cara mengaktifkan verifikasi dua langkah di akun saya?",
+    "input": "",
+    "output": "Untuk mengaktifkan verifikasi dua langkah, buka menu Profil > Keamanan, pilih Verifikasi Dua Langkah, lalu pindai kode QR menggunakan aplikasi authenticator."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "Gimana sih cara nyalain 2FA biar akun lebih aman?",
+    "input": "",
+    "output": "Caranya mudah: buka menu Profil > Keamanan, pilih Verifikasi Dua Langkah, lalu scan kode QR dengan aplikasi authenticator Anda."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "aktifkan verifikasi dua langkah",
+    "input": "",
+    "output": "Buka menu Profil > Keamanan, pilih Verifikasi Dua Langkah, lalu pindai kode QR dengan aplikasi authenticator."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "Di menu mana saya bisa setting two-factor authentication?",
+    "input": "",
+    "output": "Pengaturan Verifikasi Dua Langkah ada di menu Profil > Keamanan. Setelah memilihnya, pindai kode QR yang muncul memakai aplikasi authenticator."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "Perlu aplikasi apa untuk mengaktifkan verifikasi dua langkah?",
+    "input": "",
+    "output": "Anda perlu menggunakan aplikasi authenticator untuk memindai kode QR setelah membuka menu Profil > Keamanan dan memilih Verifikasi Dua Langkah."
+  },
+  {
+    "kb_id": "KB003",
+    "kategori": "Akun",
+    "judul": "Mengaktifkan verifikasi dua langkah",
+    "instruction": "Kak, mau aktifin keamanan tambahan pakai OTP authenticator, caranya gimana?",
+    "input": "",
+    "output": "Silakan masuk ke menu Profil > Keamanan, pilih opsi Verifikasi Dua Langkah, lalu pindai kode QR menggunakan aplikasi authenticator."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "Bagaimana cara membuat pesanan di toko ini?",
+    "input": "",
+    "output": "Untuk membuat pesanan, silakan pilih produk yang diinginkan, masukkan ke keranjang, isi alamat pengiriman, pilih kurir, lalu selesaikan pembayaran."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "Kak, saya baru pertama kali belanja, gimana cara checkout barang?",
+    "input": "",
+    "output": "Anda cukup memilih produk, memasukkannya ke keranjang, mengisi alamat pengiriman, memilih kurir, kemudian menyelesaikan pembayaran."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "cara order barang",
+    "input": "",
+    "output": "Pilih produk, masukkan ke keranjang, isi alamat pengiriman, pilih kurir, lalu selesaikan pembayaran."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "Alur pemesanan produk dari awal sampai selesai seperti apa?",
+    "input": "",
+    "output": "Alurnya adalah: pilih produk, masukkan ke keranjang, isi alamat pengiriman, pilih kurir pengiriman, lalu lakukan pembayaran hingga selesai."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "Min, habis masukin barang ke keranjang terus ngapain lagi?",
+    "input": "",
+    "output": "Setelah produk masuk ke keranjang, lanjutkan dengan mengisi alamat pengiriman, memilih kurir yang diinginkan, lalu selesaikan pembayaran."
+  },
+  {
+    "kb_id": "KB004",
+    "kategori": "Pemesanan",
+    "judul": "Cara membuat pesanan",
+    "instruction": "Gimana cara beli produk di aplikasi?",
+    "input": "",
+    "output": "Pilih produk yang Anda inginkan, masukkan ke keranjang, lengkapi alamat pengiriman, pilih kurir, dan selesaikan pembayaran."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "Apakah saya bisa membatalkan pesanan yang sudah dibuat?",
+    "input": "",
+    "output": "Pesanan dapat dibatalkan selama masih berstatus Menunggu Pembayaran atau Diproses. Jika pesanan sudah berstatus Dikirim, maka pesanan tidak dapat dibatalkan."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "Min, mau cancel orderan dong, masih bisa nggak ya?",
+    "input": "",
+    "output": "Pembatalan bisa dilakukan selama status pesanan masih Menunggu Pembayaran atau Diproses. Pesanan yang sudah berstatus Dikirim tidak dapat dibatalkan."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "batalin pesanan",
+    "input": "",
+    "output": "Pesanan dapat dibatalkan selama berstatus Menunggu Pembayaran atau Diproses. Pesanan yang sudah Dikirim tidak dapat dibatalkan."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "Pesanan saya sudah dikirim, apakah masih bisa dibatalkan?",
+    "input": "",
+    "output": "Mohon maaf, pesanan yang sudah berstatus Dikirim tidak dapat dibatalkan. Pembatalan hanya berlaku saat status masih Menunggu Pembayaran atau Diproses."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "Sampai status apa pesanan masih boleh dibatalkan?",
+    "input": "",
+    "output": "Pesanan masih dapat dibatalkan selama berstatus Menunggu Pembayaran atau Diproses. Setelah berubah menjadi Dikirim, pesanan tidak bisa dibatalkan."
+  },
+  {
+    "kb_id": "KB005",
+    "kategori": "Pemesanan",
+    "judul": "Membatalkan pesanan",
+    "instruction": "Kalau salah pesan dan statusnya masih diproses, bisa cancel kan?",
+    "input": "",
+    "output": "Ya, pesanan dengan status Diproses maupun Menunggu Pembayaran masih dapat dibatalkan. Pembatalan tidak bisa dilakukan bila status sudah Dikirim."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "Bagaimana cara mengubah alamat pengiriman pada pesanan saya?",
+    "input": "",
+    "output": "Anda dapat mengubah alamat melalui menu Pesanan Saya > Ubah Alamat, namun perubahan hanya bisa dilakukan sebelum pesanan berstatus Dikemas."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "Kak, saya salah masukin alamat pengiriman, bisa diganti nggak?",
+    "input": "",
+    "output": "Bisa, selama pesanan belum berstatus Dikemas. Silakan ubah melalui menu Pesanan Saya > Ubah Alamat."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "ganti alamat pengiriman",
+    "input": "",
+    "output": "Alamat hanya dapat diubah sebelum pesanan berstatus Dikemas, melalui menu Pesanan Saya > Ubah Alamat."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "Apakah alamat masih bisa diganti kalau pesanan sudah dikemas?",
+    "input": "",
+    "output": "Mohon maaf, alamat pengiriman hanya dapat diubah sebelum pesanan berstatus Dikemas. Jika masih memenuhi syarat, silakan ubah melalui menu Pesanan Saya > Ubah Alamat."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "Di mana letak menu untuk mengganti alamat orderan?",
+    "input": "",
+    "output": "Menu untuk mengubah alamat terdapat di Pesanan Saya > Ubah Alamat, dan hanya tersedia sebelum pesanan berstatus Dikemas."
+  },
+  {
+    "kb_id": "KB006",
+    "kategori": "Pemesanan",
+    "judul": "Mengubah alamat pengiriman",
+    "instruction": "Min, mau ganti alamat rumah buat pesanan yang baru dibayar, caranya gimana?",
+    "input": "",
+    "output": "Selama pesanan belum berstatus Dikemas, silakan buka menu Pesanan Saya > Ubah Alamat untuk memperbarui alamat pengiriman Anda."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "Metode pembayaran apa saja yang tersedia?",
+    "input": "",
+    "output": "Metode pembayaran yang tersedia meliputi transfer virtual account, e-wallet, QRIS, kartu kredit, dan bayar di tempat (COD)."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "Bisa bayar pakai apa aja nih di sini?",
+    "input": "",
+    "output": "Anda bisa membayar menggunakan transfer virtual account, e-wallet, QRIS, kartu kredit, maupun bayar di tempat (COD)."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "metode pembayaran",
+    "input": "",
+    "output": "Tersedia transfer virtual account, e-wallet, QRIS, kartu kredit, dan bayar di tempat (COD)."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "Apakah pembayaran lewat QRIS dan e-wallet tersedia?",
+    "input": "",
+    "output": "Ya, tersedia pembayaran melalui QRIS dan e-wallet. Selain itu, Anda juga bisa menggunakan transfer virtual account, kartu kredit, dan bayar di tempat (COD)."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "Bisa bayar di tempat (COD) nggak min?",
+    "input": "",
+    "output": "Bisa. Selain bayar di tempat (COD), kami juga menyediakan pembayaran via transfer virtual account, e-wallet, QRIS, dan kartu kredit."
+  },
+  {
+    "kb_id": "KB007",
+    "kategori": "Pembayaran",
+    "judul": "Metode pembayaran",
+    "instruction": "Kalau mau bayar pakai kartu kredit atau virtual account apakah bisa?",
+    "input": "",
+    "output": "Ya, kedua metode tersebut tersedia. Pilihan pembayaran kami meliputi transfer virtual account, e-wallet, QRIS, kartu kredit, dan bayar di tempat (COD)."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "Berapa lama batas waktu pembayaran pesanan?",
+    "input": "",
+    "output": "Pembayaran harus diselesaikan dalam waktu 24 jam. Jika melewati batas waktu tersebut, pesanan akan dibatalkan secara otomatis."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "Min, orderan saya belum dibayar, dikasih waktu berapa lama ya?",
+    "input": "",
+    "output": "Batas waktu pembayaran adalah 24 jam. Apabila lewat dari 24 jam belum dibayar, pesanan akan otomatis dibatalkan."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "batas waktu bayar",
+    "input": "",
+    "output": "Pembayaran harus diselesaikan dalam 24 jam. Jika lewat, pesanan dibatalkan otomatis."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "Apa yang terjadi kalau saya lupa membayar pesanan lebih dari 24 jam?",
+    "input": "",
+    "output": "Jika pembayaran tidak diselesaikan dalam 24 jam, pesanan akan dibatalkan secara otomatis."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "Kalau lewat sehari belum transfer, pesanan otomatis batal ya?",
+    "input": "",
+    "output": "Benar, pembayaran wajib diselesaikan dalam 24 jam. Jika melewati batas waktu tersebut, pesanan akan dibatalkan otomatis."
+  },
+  {
+    "kb_id": "KB008",
+    "kategori": "Pembayaran",
+    "judul": "Batas waktu pembayaran",
+    "instruction": "Maksimal berapa jam setelah checkout harus bayar?",
+    "input": "",
+    "output": "Pembayaran harus diselesaikan maksimal dalam 24 jam agar pesanan tidak dibatalkan otomatis."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "Berapa batas maksimal transaksi untuk pembayaran COD?",
+    "input": "",
+    "output": "Pembayaran dengan metode COD hanya berlaku untuk pesanan dengan total maksimal Rp2.000.000."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "Kalau belanja di atas 2 juta bisa pakai COD nggak?",
+    "input": "",
+    "output": "Tidak bisa. Metode COD hanya berlaku untuk pesanan dengan total transaksi maksimal Rp2.000.000."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "batas transaksi COD",
+    "input": "",
+    "output": "COD hanya berlaku untuk pesanan dengan total maksimal Rp2.000.000."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "Kenapa pilihan COD saya tidak muncul padahal total belanja banyak?",
+    "input": "",
+    "output": "COD hanya tersedia untuk pesanan dengan total maksimal Rp2.000.000. Pastikan total belanja Anda tidak melebihi batas tersebut."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "Maksimal nominal orderan buat bayar di tempat berapa ya kak?",
+    "input": "",
+    "output": "Maksimal total pesanan untuk bayar di tempat (COD) adalah Rp2.000.000."
+  },
+  {
+    "kb_id": "KB009",
+    "kategori": "Pembayaran",
+    "judul": "Batas transaksi COD",
+    "instruction": "Apakah ada limit belanja untuk metode bayar di tempat?",
+    "input": "",
+    "output": "Ya, metode COD memiliki batas maksimal total pesanan sebesar Rp2.000.000."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "Berapa lama estimasi waktu pengiriman reguler?",
+    "input": "",
+    "output": "Estimasi pengiriman reguler adalah 2-4 hari kerja untuk Pulau Jawa dan 4-7 hari kerja untuk luar Pulau Jawa. Sementara itu, layanan same day hanya tersedia untuk wilayah Jabodetabek."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "Min, paket ke luar Jawa biasanya nyampe berapa hari?",
+    "input": "",
+    "output": "Untuk pengiriman reguler ke luar Pulau Jawa, estimasinya 4-7 hari kerja. Kalau di Pulau Jawa 2-4 hari kerja, dan layanan same day hanya untuk Jabodetabek."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "estimasi pengiriman",
+    "input": "",
+    "output": "Reguler 2-4 hari kerja di Pulau Jawa dan 4-7 hari kerja di luar Jawa. Same day hanya untuk Jabodetabek."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "Apakah layanan pengiriman same day tersedia di seluruh Indonesia?",
+    "input": "",
+    "output": "Tidak, layanan same day hanya tersedia untuk wilayah Jabodetabek. Untuk pengiriman reguler, estimasinya 2-4 hari kerja di Pulau Jawa dan 4-7 hari kerja di luar Jawa."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "Kalau kirim ke area Jawa berapa hari sampai?",
+    "input": "",
+    "output": "Untuk pengiriman reguler di Pulau Jawa, estimasinya adalah 2-4 hari kerja."
+  },
+  {
+    "kb_id": "KB010",
+    "kategori": "Pengiriman",
+    "judul": "Estimasi pengiriman",
+    "instruction": "Kak, pengirimannya bisa sampai hari ini nggak?",
+    "input": "",
+    "output": "Layanan same day hanya tersedia untuk wilayah Jabodetabek. Untuk pengiriman reguler, estimasinya 2-4 hari kerja di Pulau Jawa dan 4-7 hari kerja di luar Jawa."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "Bagaimana cara melacak posisi paket saya?",
+    "input": "",
+    "output": "Untuk melacak paket, silakan buka menu Pesanan Saya, pilih pesanan yang ingin dicek, lalu klik 'Lacak' untuk melihat nomor resi dan posisi paket."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "Min, cara cek nomor resi dan tracking paket gimana?",
+    "input": "",
+    "output": "Buka menu Pesanan Saya, pilih pesanan terkait, kemudian klik tombol Lacak untuk melihat nomor resi serta posisi paket Anda."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "lacak paket",
+    "input": "",
+    "output": "Buka Pesanan Saya, pilih pesanan, lalu klik Lacak untuk melihat nomor resi dan posisi paket."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "Di mana saya bisa melihat nomor resi pengiriman?",
+    "input": "",
+    "output": "Nomor resi dan posisi paket dapat dilihat dengan membuka menu Pesanan Saya, memilih pesanan Anda, lalu mengklik Lacak."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "Paket saya sudah sampai mana ya, ngeceknya di mana?",
+    "input": "",
+    "output": "Anda dapat mengecek posisi paket melalui menu Pesanan Saya, pilih pesanan tersebut, lalu klik Lacak."
+  },
+  {
+    "kb_id": "KB011",
+    "kategori": "Pengiriman",
+    "judul": "Melacak paket",
+    "instruction": "Kak, tombol buat lihat tracking pengiriman ada di mana?",
+    "input": "",
+    "output": "Silakan masuk ke Pesanan Saya, pilih pesanan yang dimaksud, lalu klik 'Lacak' untuk menampilkan nomor resi dan posisi paket."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "Status pesanan sudah Terkirim tetapi paket belum saya terima, apa yang harus saya lakukan?",
+    "input": "",
+    "output": "Jika status sudah Terkirim namun paket belum diterima, silakan laporkan ke Customer Service maksimal dalam 2x24 jam."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "Min, di aplikasi tulisannya sudah sampai tapi barangnya belum nyampe ke rumah nih!",
+    "input": "",
+    "output": "Silakan segera laporkan ke Customer Service maksimal dalam 2x24 jam apabila status pesanan sudah Terkirim tetapi paket belum Anda terima."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "paket belum diterima status terkirim",
+    "input": "",
+    "output": "Jika status Terkirim tetapi paket belum diterima, laporkan ke Customer Service maksimal 2x24 jam."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "Berapa batas waktu melapor jika status terkirim tapi barang belum sampai?",
+    "input": "",
+    "output": "Batas waktu untuk melapor ke Customer Service adalah maksimal 2x24 jam jika status sudah Terkirim namun paket belum diterima."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "Statusnya delivered tapi saya tidak merasa menerima paket, harus lapor ke mana?",
+    "input": "",
+    "output": "Silakan laporkan kejadian tersebut ke Customer Service maksimal 2x24 jam."
+  },
+  {
+    "kb_id": "KB012",
+    "kategori": "Pengiriman",
+    "judul": "Paket belum diterima",
+    "instruction": "Kak, barang belum diterima padahal statusnya sudah selesai terkirim, solusinya gimana?",
+    "input": "",
+    "output": "Mohon segera laporkan ke Customer Service dalam waktu maksimal 2x24 jam agar dapat dibantu pengecekan."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "Apa saja syarat untuk mengajukan retur barang?",
+    "input": "",
+    "output": "Retur barang dapat diajukan maksimal 7 hari setelah barang diterima, dengan melampirkan video unboxing serta memastikan barang masih dalam kemasan asli."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "Min, kalau mau balikin barang syaratnya apa aja ya?",
+    "input": "",
+    "output": "Syarat retur adalah diajukan maksimal 7 hari setelah barang diterima, menyertakan video unboxing, dan barang masih memiliki kemasan asli."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "syarat retur barang",
+    "input": "",
+    "output": "Retur diajukan maksimal 7 hari setelah barang diterima, dengan video unboxing dan kemasan asli."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "Batas waktu pengajuan retur berapa hari setelah paket diterima?",
+    "input": "",
+    "output": "Pengajuan retur maksimal 7 hari setelah barang diterima, dan wajib disertai video unboxing serta kemasan asli."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "Apakah retur wajib menggunakan video unboxing?",
+    "input": "",
+    "output": "Ya, pengajuan retur memerlukan video unboxing dan kemasan asli, serta harus diajukan maksimal 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB013",
+    "kategori": "Pengembalian",
+    "judul": "Syarat retur barang",
+    "instruction": "Saya mau komplain pengembalian barang, dokumen atau bukti apa yang harus disiapkan?",
+    "input": "",
+    "output": "Siapkan video unboxing dan pastikan kemasan asli masih ada. Ajukan retur maksimal 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "Produk apa saja yang tidak dapat diretur?",
+    "input": "",
+    "output": "Makanan segar, produk digital, dan pakaian dalam tidak dapat diretur, kecuali jika terjadi salah kirim."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "Apakah pakaian dalam atau makanan segar bisa dikembalikan?",
+    "input": "",
+    "output": "Tidak bisa. Makanan segar, produk digital, dan pakaian dalam tidak dapat diretur, kecuali dalam kasus salah kirim."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "produk tidak bisa diretur",
+    "input": "",
+    "output": "Makanan segar, produk digital, dan pakaian dalam tidak dapat diretur, kecuali salah kirim."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "Kalau produk digital yang dikirim ternyata salah, apakah masih boleh diretur?",
+    "input": "",
+    "output": "Ya, makanan segar, produk digital, dan pakaian dalam memang tidak dapat diretur, kecuali jika terjadi salah kirim."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "Barang apa saja yang dikecualikan dari kebijakan retur?",
+    "input": "",
+    "output": "Produk yang dikecualikan dari retur adalah makanan segar, produk digital, dan pakaian dalam, kecuali bila salah kirim."
+  },
+  {
+    "kb_id": "KB014",
+    "kategori": "Pengembalian",
+    "judul": "Produk yang tidak bisa diretur",
+    "instruction": "Min, saya beli produk digital, bisa minta retur nggak?",
+    "input": "",
+    "output": "Produk digital tidak dapat diretur. Pengecualian hanya berlaku apabila terjadi salah kirim. Begitu juga dengan makanan segar dan pakaian dalam."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "Berapa lama proses refund dana setelah retur disetujui?",
+    "input": "",
+    "output": "Lama proses refund berbeda sesuai metode pembayaran: e-wallet 1-2 hari kerja, transfer bank 3-5 hari kerja, dan kartu kredit hingga 14 hari kerja."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "Min, uang refund saya masuknya berapa hari ya?",
+    "input": "",
+    "output": "Estimasi refund ke e-wallet adalah 1-2 hari kerja, transfer bank 3-5 hari kerja, dan kartu kredit hingga 14 hari kerja."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "lama proses refund",
+    "input": "",
+    "output": "Refund ke e-wallet 1-2 hari kerja, transfer bank 3-5 hari kerja, kartu kredit hingga 14 hari kerja."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "Kalau bayar pakai kartu kredit, refund butuh waktu berapa lama?",
+    "input": "",
+    "output": "Untuk pembayaran kartu kredit, proses refund membutuhkan waktu hingga 14 hari kerja."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "Lebih cepat mana proses refund ke e-wallet atau transfer bank?",
+    "input": "",
+    "output": "Lebih cepat ke e-wallet dengan estimasi 1-2 hari kerja, sedangkan transfer bank membutuhkan 3-5 hari kerja (kartu kredit hingga 14 hari kerja)."
+  },
+  {
+    "kb_id": "KB015",
+    "kategori": "Pengembalian",
+    "judul": "Lama proses refund",
+    "instruction": "Refund saya ke rekening bank belum masuk juga, biasanya memang berapa hari kerja?",
+    "input": "",
+    "output": "Proses refund melalui transfer bank membutuhkan waktu 3-5 hari kerja. Sebagai perbandingan, e-wallet 1-2 hari kerja dan kartu kredit hingga 14 hari kerja."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "Berapa lama masa garansi untuk produk elektronik?",
+    "input": "",
+    "output": "Produk elektronik memiliki garansi toko selama 12 bulan untuk cacat pabrik. Garansi tidak mencakup kerusakan akibat air atau jatuh."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "Kak, garansi toko buat barang elektronik mencakup apa aja?",
+    "input": "",
+    "output": "Produk elektronik bergaransi toko 12 bulan khusus untuk cacat pabrik, tidak termasuk kerusakan akibat air atau jatuh."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "masa garansi elektronik",
+    "input": "",
+    "output": "Produk elektronik bergaransi toko 12 bulan untuk cacat pabrik, tidak termasuk kerusakan akibat air atau jatuh."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "Kalau HP atau barang elektronik rusak karena jatuh, apakah bisa diklaim garansi?",
+    "input": "",
+    "output": "Tidak bisa. Garansi toko 12 bulan untuk produk elektronik hanya berlaku untuk cacat pabrik, tidak termasuk kerusakan akibat air atau jatuh."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "Barang elektronik kena air, masuk garansi toko nggak min?",
+    "input": "",
+    "output": "Mohon maaf, kerusakan akibat air maupun jatuh tidak termasuk dalam cakupan garansi toko 12 bulan yang khusus menanggung cacat pabrik."
+  },
+  {
+    "kb_id": "KB016",
+    "kategori": "Garansi",
+    "judul": "Masa garansi elektronik",
+    "instruction": "Garansi toko untuk barang elektronik berlaku berapa bulan?",
+    "input": "",
+    "output": "Garansi toko untuk produk elektronik berlaku selama 12 bulan untuk kerusakan akibat cacat pabrik."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "Bagaimana cara mengajukan klaim garansi?",
+    "input": "",
+    "output": "Klaim garansi dapat diajukan melalui menu Bantuan > Klaim Garansi dengan melampirkan invoice dan foto kerusakan."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "Min, barang saya rusak dan masih garansi, cara klaimnya gimana?",
+    "input": "",
+    "output": "Silakan ajukan lewat menu Bantuan > Klaim Garansi, lalu lampirkan invoice pembelian dan foto kerusakan produk."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "cara klaim garansi",
+    "input": "",
+    "output": "Ajukan lewat menu Bantuan > Klaim Garansi dengan melampirkan invoice dan foto kerusakan."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "Apa saja yang harus dilampirkan saat klaim garansi?",
+    "input": "",
+    "output": "Saat mengajukan klaim garansi melalui menu Bantuan > Klaim Garansi, Anda perlu melampirkan invoice dan foto kerusakan."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "Di menu mana saya bisa mengurus klaim garansi produk?",
+    "input": "",
+    "output": "Anda dapat mengajukan klaim garansi melalui menu Bantuan > Klaim Garansi dengan menyertakan invoice dan foto kerusakan."
+  },
+  {
+    "kb_id": "KB017",
+    "kategori": "Garansi",
+    "judul": "Cara klaim garansi",
+    "instruction": "Kak, mau klaim garansi harus kirim bukti apa aja?",
+    "input": "",
+    "output": "Silakan lampirkan invoice dan foto kerusakan saat mengajukan melalui menu Bantuan > Klaim Garansi."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "Apakah saya bisa menggabungkan beberapa voucher dalam satu transaksi?",
+    "input": "",
+    "output": "Dalam satu transaksi, Anda hanya dapat menggunakan satu voucher diskon dan satu voucher gratis ongkir."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "Min, boleh pakai 2 voucher diskon sekaligus nggak pas checkout?",
+    "input": "",
+    "output": "Tidak bisa. Satu transaksi hanya bisa memakai satu voucher diskon dan satu voucher gratis ongkir."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "aturan pakai voucher",
+    "input": "",
+    "output": "Satu transaksi hanya bisa memakai satu voucher diskon dan satu voucher gratis ongkir."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "Bisa nggak gabung voucher diskon sama voucher gratis ongkir?",
+    "input": "",
+    "output": "Bisa! Dalam satu transaksi, Anda diperbolehkan menggunakan satu voucher diskon sekaligus satu voucher gratis ongkir."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "Berapa maksimal voucher yang bisa dipakai dalam sekali belanja?",
+    "input": "",
+    "output": "Maksimal satu voucher diskon dan satu voucher gratis ongkir per transaksi."
+  },
+  {
+    "kb_id": "KB018",
+    "kategori": "Promo",
+    "judul": "Penggunaan voucher",
+    "instruction": "Kenapa saya nggak bisa pasang dua kode promo diskon barengan?",
+    "input": "",
+    "output": "Karena ketentuan penggunaan voucher membatasi satu transaksi hanya untuk satu voucher diskon dan satu voucher gratis ongkir."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "Bagaimana cara kerja program poin member?",
+    "input": "",
+    "output": "Setiap belanja Rp10.000, Anda akan mendapatkan 1 poin. Nilai 1 poin adalah Rp100, dan poin akan hangus setelah 12 bulan."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "Min, 1 poin itu nilainya berapa rupiah ya?",
+    "input": "",
+    "output": "1 poin bernilai Rp100. Anda mendapatkan 1 poin dari setiap belanja Rp10.000, dan poin berlaku selama 12 bulan sebelum hangus."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "program poin member",
+    "input": "",
+    "output": "Setiap belanja Rp10.000 mendapat 1 poin. 1 poin senilai Rp100 dan hangus setelah 12 bulan."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "Kapan poin member saya akan hangus?",
+    "input": "",
+    "output": "Poin member akan hangus setelah 12 bulan. Anda memperoleh 1 poin setiap belanja Rp10.000 dengan nilai Rp100 per poin."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "Berapa minimal belanja untuk mendapatkan 1 poin?",
+    "input": "",
+    "output": "Anda akan mendapatkan 1 poin setiap melakukan belanja Rp10.000. Nilai 1 poin setara Rp100 dan akan hangus setelah 12 bulan."
+  },
+  {
+    "kb_id": "KB019",
+    "kategori": "Promo",
+    "judul": "Program poin member",
+    "instruction": "Poin saya bisa kedaluwarsa nggak kak?",
+    "input": "",
+    "output": "Ya, poin akan hangus setelah 12 bulan. Setiap belanja Rp10.000 menghasilkan 1 poin senilai Rp100."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "Kapan jam operasional Customer Service?",
+    "input": "",
+    "output": "Customer Service tersedia setiap hari pukul 08.00-21.00 WIB melalui live chat dan email."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "Min, CS buka jam berapa sampai jam berapa? Hari libur buka nggak?",
+    "input": "",
+    "output": "Customer Service buka setiap hari mulai pukul 08.00-21.00 WIB dan dapat dihubungi melalui live chat maupun email."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "jam operasional cs",
+    "input": "",
+    "output": "Customer Service tersedia setiap hari pukul 08.00-21.00 WIB melalui live chat dan email."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "Apakah Customer Service bisa dihubungi pada malam hari atau akhir pekan?",
+    "input": "",
+    "output": "Customer Service beroperasi setiap hari pukul 08.00-21.00 WIB melalui live chat dan email."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "Lewat kanal apa saja saya bisa chat CS pada jam operasional?",
+    "input": "",
+    "output": "Pada pukul 08.00-21.00 WIB setiap hari, Anda bisa menghubungi Customer Service melalui live chat dan email."
+  },
+  {
+    "kb_id": "KB020",
+    "kategori": "Layanan",
+    "judul": "Jam operasional CS",
+    "instruction": "Kalau saya butuh bantuan jam 9 pagi hari Minggu, CS aktif kan?",
+    "input": "",
+    "output": "Ya, Customer Service aktif setiap hari pada pukul 08.00-21.00 WIB melalui live chat dan email."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "Bagaimana cara mengubah nomor telepon yang terdaftar di akun?",
+    "input": "",
+    "output": "Buka menu Profil > Data Diri > Ubah Nomor. Kode OTP akan dikirimkan ke nomor lama dan nomor baru Anda untuk proses verifikasi."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "Kak, mau ganti nomor HP di akun gimana caranya?",
+    "input": "",
+    "output": "Silakan masuk ke Profil > Data Diri > Ubah Nomor. Nanti kode OTP akan dikirim ke nomor lama dan nomor baru untuk verifikasi."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "ubah nomor telepon",
+    "input": "",
+    "output": "Buka Profil > Data Diri > Ubah Nomor. Kode OTP dikirim ke nomor lama dan nomor baru untuk verifikasi."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "Ke nomor mana kode OTP dikirim saat ganti nomor telepon?",
+    "input": "",
+    "output": "Saat mengganti nomor melalui Profil > Data Diri > Ubah Nomor, kode OTP dikirim ke nomor lama dan nomor baru untuk verifikasi."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "Kalau mau update no HP akun, langkahnya apa?",
+    "input": "",
+    "output": "Masuk ke menu Profil > Data Diri > Ubah Nomor, lalu lakukan verifikasi menggunakan kode OTP yang dikirim ke nomor lama dan nomor baru."
+  },
+  {
+    "kb_id": "KB021",
+    "kategori": "Akun",
+    "judul": "Mengubah nomor telepon",
+    "instruction": "Min, kenapa pas ganti nomor HP diminta OTP dari dua nomor?",
+    "input": "",
+    "output": "Memang demikian prosedurnya untuk verifikasi keamanan. Setelah membuka Profil > Data Diri > Ubah Nomor, kode OTP dikirim ke nomor lama maupun nomor baru."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "Bagaimana cara menghapus akun saya secara permanen?",
+    "input": "",
+    "output": "Pengajuan hapus akun dapat dilakukan melalui menu Bantuan > Hapus Akun. Prosesnya memakan waktu 14 hari dan hanya bisa dilakukan jika tidak ada pesanan aktif maupun saldo tertahan."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "Min, saya mau tutup akun, prosesnya berapa lama dan ada syaratnya nggak?",
+    "input": "",
+    "output": "Ajukan lewat Bantuan > Hapus Akun. Proses penghapusan memakan waktu 14 hari dan syaratnya tidak ada pesanan aktif atau saldo tertahan."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "hapus akun",
+    "input": "",
+    "output": "Penghapusan akun diajukan lewat Bantuan > Hapus Akun. Proses 14 hari dan hanya bisa jika tidak ada pesanan aktif atau saldo tertahan."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "Kenapa akun saya tidak bisa dihapus padahal masih ada pesanan?",
+    "input": "",
+    "output": "Penghapusan akun hanya bisa diproses apabila tidak ada pesanan aktif atau saldo tertahan. Pengajuan dilakukan lewat Bantuan > Hapus Akun dengan proses 14 hari."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "Di menu mana letak fitur hapus akun?",
+    "input": "",
+    "output": "Fitur hapus akun ada di menu Bantuan > Hapus Akun. Proses memakan waktu 14 hari dengan syarat tidak ada pesanan aktif atau saldo tertahan."
+  },
+  {
+    "kb_id": "KB022",
+    "kategori": "Akun",
+    "judul": "Menghapus akun",
+    "instruction": "Kalau masih ada saldo di akun apakah tetap bisa mengajukan penghapusan akun?",
+    "input": "",
+    "output": "Tidak bisa. Penghapusan akun hanya dapat dilakukan jika tidak ada pesanan aktif atau saldo tertahan. Pengajuannya melalui Bantuan > Hapus Akun dan diproses dalam 14 hari."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "Bagaimana cara mengganti alamat email yang terdaftar?",
+    "input": "",
+    "output": "Anda dapat mengganti email melalui menu Profil > Keamanan dengan melakukan verifikasi tautan yang dikirim ke email baru. Pergantian email hanya diperbolehkan satu kali per 90 hari."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "Min, seberapa sering saya bisa ganti email akun?",
+    "input": "",
+    "output": "Email hanya dapat diganti satu kali setiap 90 hari. Caranya melalui Profil > Keamanan, lalu lakukan verifikasi lewat tautan yang dikirim ke email baru."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "ganti email terdaftar",
+    "input": "",
+    "output": "Email dapat diganti satu kali per 90 hari melalui Profil > Keamanan, dengan verifikasi tautan ke email baru."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "Kok saya nggak bisa ganti email lagi ya? Padahal baru ganti bulan lalu.",
+    "input": "",
+    "output": "Email memang hanya dapat diganti satu kali per 90 hari melalui menu Profil > Keamanan, dengan verifikasi tautan ke email baru."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "Apa langkah verifikasi saat mengganti email akun?",
+    "input": "",
+    "output": "Setelah mengubah email melalui Profil > Keamanan, Anda harus memverifikasi tautan yang dikirimkan ke email baru. Penggantian berlaku maksimal satu kali per 90 hari."
+  },
+  {
+    "kb_id": "KB023",
+    "kategori": "Akun",
+    "judul": "Mengganti email terdaftar",
+    "instruction": "Di mana menu untuk mengubah email yang terhubung dengan akun?",
+    "input": "",
+    "output": "Anda dapat mengubahnya di menu Profil > Keamanan. Pastikan email baru diverifikasi lewat tautan yang dikirim, dan ingat batas penggantian satu kali per 90 hari."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "Apakah saya bisa login menggunakan akun Google?",
+    "input": "",
+    "output": "Bisa. Pilih tombol 'Masuk dengan Google' di halaman login. Jika email Google Anda belum terdaftar, akun akan dibuat secara otomatis."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "Kak, kalau belum punya akun terus klik masuk pakai Google gimana?",
+    "input": "",
+    "output": "Akun Anda akan otomatis dibuat jika email tersebut belum terdaftar. Cukup pilih tombol 'Masuk dengan Google' di halaman login."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "login dengan google",
+    "input": "",
+    "output": "Pilih tombol Masuk dengan Google di halaman login. Akun otomatis dibuat jika email belum terdaftar."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "Gimana cara daftar cepat pakai Google?",
+    "input": "",
+    "output": "Di halaman login, pilih tombol 'Masuk dengan Google'. Jika email Anda belum terdaftar, sistem akan membuatkan akun secara otomatis."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "Kalau email Google saya belum pernah didaftarkan, apakah harus registrasi manual dulu?",
+    "input": "",
+    "output": "Tidak perlu. Anda cukup memilih tombol 'Masuk dengan Google' di halaman login, dan akun akan otomatis dibuat."
+  },
+  {
+    "kb_id": "KB024",
+    "kategori": "Akun",
+    "judul": "Login dengan Google",
+    "instruction": "Min, bisa masuk tanpa ketik password pakai akun Gmail nggak?",
+    "input": "",
+    "output": "Bisa, gunakan tombol 'Masuk dengan Google' di halaman login. Akun otomatis dibuat bila email belum terdaftar."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "Saya menerima notifikasi login dari perangkat yang tidak dikenal, apa yang harus saya lakukan?",
+    "input": "",
+    "output": "Jika terdapat login dari perangkat tak dikenal, segera ganti password akun Anda dan aktifkan fitur verifikasi dua langkah."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "Min, ada notif mencurigakan akun saya dibuka orang lain! Tolong!",
+    "input": "",
+    "output": "Segera ganti password Anda sekarang juga, lalu aktifkan verifikasi dua langkah untuk mengamankan akun."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "notifikasi login mencurigakan",
+    "input": "",
+    "output": "Jika ada login dari perangkat tak dikenal, segera ganti password dan aktifkan verifikasi dua langkah."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "Apa langkah pengamanan jika saya melihat aktivitas login asing?",
+    "input": "",
+    "output": "Segera ubah password Anda dan aktifkan verifikasi dua langkah agar akun lebih terlindungi."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "Takut akun dibajak nih karena ada notif perangkat asing, harus ngapain dulu?",
+    "input": "",
+    "output": "Langkah pertama yang harus segera dilakukan adalah mengganti password dan mengaktifkan verifikasi dua langkah."
+  },
+  {
+    "kb_id": "KB025",
+    "kategori": "Akun",
+    "judul": "Notifikasi mencurigakan",
+    "instruction": "Bagaimana cara menangani pemberitahuan akses dari perangkat yang tidak saya kenali?",
+    "input": "",
+    "output": "Bila mendapati login dari perangkat tak dikenal, segera ganti password akun Anda dan aktifkan verifikasi dua langkah."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "Saya sudah membayar tetapi pesanan tidak muncul di aplikasi, bagaimana solusinya?",
+    "input": "",
+    "output": "Silakan periksa folder Menunggu Pembayaran dan email konfirmasi Anda. Jika pesanan tetap tidak muncul, hubungi Customer Service dengan menyertakan bukti pembayaran."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "Min, duit udah kepotong tapi orderannya kok nggak kelihatan ya?",
+    "input": "",
+    "output": "Coba cek folder Menunggu Pembayaran dan email konfirmasi terlebih dahulu. Bila tetap tidak ditemukan, silakan hubungi CS dengan melampirkan bukti pembayaran."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "pesanan tidak muncul",
+    "input": "",
+    "output": "Cek folder Menunggu Pembayaran dan email konfirmasi. Jika tetap tidak ada, hubungi CS dengan bukti pembayaran."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "Di mana saya harus mengecek jika pesanan belum terlihat setelah checkout?",
+    "input": "",
+    "output": "Silakan cek folder Menunggu Pembayaran serta email konfirmasi. Apabila tetap tidak ada, hubungi CS sambil menyiapkan bukti pembayaran."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "Kalau mau lapor pesanan hilang setelah bayar, perlu bawa bukti apa?",
+    "input": "",
+    "output": "Setelah mengecek folder Menunggu Pembayaran dan email konfirmasi, hubungi CS dengan melampirkan bukti pembayaran Anda."
+  },
+  {
+    "kb_id": "KB026",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan tidak muncul",
+    "instruction": "Kak, kok pesanan saya kosong padahal sudah transfer?",
+    "input": "",
+    "output": "Mohon cek folder Menunggu Pembayaran dan email konfirmasi terlebih dahulu. Jika masih tidak muncul, silakan hubungi CS dengan bukti pembayaran."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "Apakah tersedia fitur dropship saat pemesanan?",
+    "input": "",
+    "output": "Ya, fitur dropship tersedia saat checkout. Anda dapat mengisi nama dan nomor pengirim agar nama pembeli tidak tercantum di resi."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "Min, saya dropshipper, bisa nggak nama saya yang muncul di resi?",
+    "input": "",
+    "output": "Bisa! Gunakan fitur dropship saat checkout, lalu isi nama dan nomor pengirim supaya nama pembeli tidak tercantum di resi."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "pesanan dropshipper",
+    "input": "",
+    "output": "Fitur dropship tersedia saat checkout. Isi nama dan nomor pengirim agar nama pembeli tidak tercantum di resi."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "Bagaimana cara menggunakan fitur dropship?",
+    "input": "",
+    "output": "Saat melakukan checkout, aktifkan fitur dropship lalu isi nama dan nomor pengirim agar nama pembeli tidak dicantumkan pada resi."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "Kalau pesan sebagai dropshipper, data apa yang perlu diisi saat checkout?",
+    "input": "",
+    "output": "Anda perlu mengisi nama dan nomor pengirim melalui fitur dropship saat checkout agar nama pembeli tidak tercantum pada resi."
+  },
+  {
+    "kb_id": "KB027",
+    "kategori": "Pemesanan",
+    "judul": "Pesanan sebagai dropshipper",
+    "instruction": "Kak, di mana setting dropship pas mau bayar pesanan?",
+    "input": "",
+    "output": "Fitur dropship tersedia langsung saat proses checkout. Isi nama dan nomor pengirim agar nama pembeli tidak tampil di resi."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "Bagaimana cara melakukan pembelian dalam jumlah besar atau grosir?",
+    "input": "",
+    "output": "Untuk pembelian grosir di atas 50 unit, Anda dapat meminta penawaran melalui email grosir@tokocontoh.id dengan waktu respons 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "Min, kalau mau borong lebih dari 50 pcs bisa dapet penawaran khusus nggak?",
+    "input": "",
+    "output": "Bisa. Untuk pembelian grosir di atas 50 unit, silakan kirim permintaan penawaran ke email grosir@tokocontoh.id. Respons akan diberikan dalam 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "pembelian grosir jumlah besar",
+    "input": "",
+    "output": "Pembelian grosir di atas 50 unit dapat meminta penawaran via email grosir@tokocontoh.id, respons 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "Ke email mana saya harus menghubungi untuk order grosir?",
+    "input": "",
+    "output": "Silakan kirim email ke grosir@tokocontoh.id untuk pembelian grosir di atas 50 unit. Tim akan merespons dalam 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "Berapa minimal unit untuk bisa meminta penawaran grosir?",
+    "input": "",
+    "output": "Penawaran grosir dapat diminta untuk pembelian di atas 50 unit melalui email grosir@tokocontoh.id dengan respons 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB028",
+    "kategori": "Pemesanan",
+    "judul": "Pembelian dalam jumlah besar",
+    "instruction": "Berapa lama balasan email penawaran grosir dari toko?",
+    "input": "",
+    "output": "Email permintaan penawaran grosir ke grosir@tokocontoh.id untuk pembelian di atas 50 unit akan direspons dalam 1x24 jam kerja."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "Apa yang bisa saya lakukan jika stok produk yang saya inginkan sedang habis?",
+    "input": "",
+    "output": "Untuk produk bertanda Stok Habis, Anda dapat mengaktifkan pengingat melalui tombol 'Beritahu Saya'. Notifikasi akan dikirimkan saat stok kembali tersedia."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "Min, barang yang mau saya beli sold out, gimana biar tahu kalau udah restock?",
+    "input": "",
+    "output": "Klik tombol 'Beritahu Saya' pada produk yang bertanda Stok Habis. Anda akan menerima notifikasi begitu stok tersedia kembali."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "stok habis notifikasi restock",
+    "input": "",
+    "output": "Produk bertanda Stok Habis dapat diberi pengingat lewat tombol Beritahu Saya, notifikasi dikirim saat stok tersedia."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "Apakah ada fitur pengingat saat barang sudah tersedia lagi?",
+    "input": "",
+    "output": "Ya, gunakan tombol 'Beritahu Saya' pada halaman produk bertanda Stok Habis untuk mendapatkan notifikasi ketika stok tersedia."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "Kak, tombol apa yang diklik biar dikabarin kalau stok masuk lagi?",
+    "input": "",
+    "output": "Silakan tekan tombol 'Beritahu Saya' pada produk bertanda Stok Habis. Sistem akan mengirim notifikasi saat stok tersedia."
+  },
+  {
+    "kb_id": "KB029",
+    "kategori": "Pemesanan",
+    "judul": "Stok habis",
+    "instruction": "Produk favorit saya habis stoknya, apakah bisa pasang pengingat?",
+    "input": "",
+    "output": "Tentu bisa. Klik tombol 'Beritahu Saya' pada produk yang bertanda Stok Habis agar Anda mendapat notifikasi ketika barang kembali tersedia."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "Berapa lama estimasi pengiriman untuk produk pre-order?",
+    "input": "",
+    "output": "Produk pre-order akan dikirim sesuai estimasi yang tertera pada halaman produk, umumnya antara 7-21 hari kerja setelah pembayaran."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "Min, kalau beli barang PO dikirimnya berapa hari?",
+    "input": "",
+    "output": "Umumnya produk pre-order dikirim dalam 7-21 hari kerja setelah pembayaran, sesuai estimasi di halaman produk."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "pengiriman pre-order",
+    "input": "",
+    "output": "Produk pre-order dikirim sesuai estimasi pada halaman produk, umumnya 7-21 hari kerja setelah pembayaran."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "Kapan estimasi pre-order mulai dihitung?",
+    "input": "",
+    "output": "Estimasi pengiriman produk pre-order umumnya 7-21 hari kerja dihitung setelah pembayaran dilakukan, sesuai keterangan di halaman produk."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "Kak, saya pesan barang PO, di mana bisa lihat estimasi pengirimannya?",
+    "input": "",
+    "output": "Estimasi pengiriman produk pre-order tercantum pada halaman produk, umumnya berkisar 7-21 hari kerja setelah pembayaran."
+  },
+  {
+    "kb_id": "KB030",
+    "kategori": "Pemesanan",
+    "judul": "Pre-order",
+    "instruction": "Apakah barang pre-order langsung dikirim setelah bayar?",
+    "input": "",
+    "output": "Tidak langsung; produk pre-order dikirim sesuai estimasi pada halaman produk, umumnya 7-21 hari kerja setelah pembayaran."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "Pembayaran saya gagal tetapi saldo sudah terpotong, bagaimana solusinya?",
+    "input": "",
+    "output": "Dana akan dikembalikan secara otomatis dalam 1-3 hari kerja. Jika dana belum kembali setelah periode tersebut, silakan kirimkan bukti mutasi ke Customer Service."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "Min, transaksi gagal tapi saldo rekening/e-wallet kepotong nih!",
+    "input": "",
+    "output": "Tenang, dana akan kembali otomatis dalam 1-3 hari kerja. Apabila belum masuk juga, silakan kirim bukti mutasi ke CS."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "pembayaran gagal saldo terpotong",
+    "input": "",
+    "output": "Dana otomatis kembali dalam 1-3 hari kerja. Jika belum kembali, kirim bukti mutasi ke CS."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "Berapa lama pengembalian dana jika pembayaran gagal tapi saldo terdebet?",
+    "input": "",
+    "output": "Pengembalian dana dilakukan otomatis dalam 1-3 hari kerja. Jika melewati waktu tersebut belum kembali, kirimkan bukti mutasi ke CS."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "Kalau sudah lewat 3 hari kerja dan saldo yang terpotong belum balik, harus ngapain?",
+    "input": "",
+    "output": "Silakan hubungi Customer Service dan kirimkan bukti mutasi Anda untuk ditindaklanjuti."
+  },
+  {
+    "kb_id": "KB031",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran gagal tapi saldo terpotong",
+    "instruction": "Kak, uang saya kepotong padahal status bayarnya gagal, apakah uangnya hilang?",
+    "input": "",
+    "output": "Tidak, dana akan otomatis kembali dalam 1-3 hari kerja. Bila belum kembali, silakan kirim bukti mutasi ke Customer Service."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "Apakah tersedia program cicilan 0% dengan kartu kredit?",
+    "input": "",
+    "output": "Ya, tersedia cicilan 0% dengan tenor 3, 6, dan 12 bulan untuk transaksi minimal Rp1.000.000 di bank mitra."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "Min, minimal belanja berapa ya buat dapet cicilan 0%?",
+    "input": "",
+    "output": "Cicilan 0% tersedia untuk transaksi minimal Rp1.000.000 di bank mitra, dengan pilihan tenor 3, 6, dan 12 bulan."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "cicilan kartu kredit 0%",
+    "input": "",
+    "output": "Cicilan 0% tenor 3, 6, dan 12 bulan tersedia untuk transaksi minimal Rp1.000.000 di bank mitra."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "Pilihan tenor cicilan kartu kredit apa saja yang ada?",
+    "input": "",
+    "output": "Pilihan tenor cicilan 0% yang tersedia adalah 3, 6, dan 12 bulan, untuk transaksi minimal Rp1.000.000 di bank mitra."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "Kalau belanja Rp800.000 pakai kartu kredit bisa cicilan 0% nggak?",
+    "input": "",
+    "output": "Tidak bisa, karena cicilan 0% tenor 3, 6, dan 12 bulan hanya berlaku untuk transaksi minimal Rp1.000.000 di bank mitra."
+  },
+  {
+    "kb_id": "KB032",
+    "kategori": "Pembayaran",
+    "judul": "Cicilan kartu kredit",
+    "instruction": "Cicilan tanpa bunga berlaku untuk bank apa?",
+    "input": "",
+    "output": "Cicilan 0% tenor 3, 6, dan 12 bulan berlaku untuk transaksi minimal Rp1.000.000 di bank mitra."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "Bagaimana cara mendapatkan invoice dan mengajukan faktur pajak?",
+    "input": "",
+    "output": "Invoice dapat langsung diunduh pada halaman detail pesanan. Untuk faktur pajak, pengajuan dilakukan maksimal 7 hari setelah pesanan selesai dengan menyertakan NPWP."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "Min, cara download invoice atau minta faktur pajak gimana?",
+    "input": "",
+    "output": "Invoice bisa diunduh di detail pesanan. Kalau perlu faktur pajak, ajukan maksimal 7 hari setelah pesanan selesai sambil menyertakan NPWP."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "invoice dan faktur pajak",
+    "input": "",
+    "output": "Invoice dapat diunduh di detail pesanan. Faktur pajak diajukan maksimal 7 hari setelah pesanan selesai dengan menyertakan NPWP."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "Batas waktu pengajuan faktur pajak berapa hari setelah pesanan selesai?",
+    "input": "",
+    "output": "Faktur pajak harus diajukan maksimal 7 hari setelah pesanan selesai dengan menyertakan NPWP."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "Dokumen apa yang wajib disertakan untuk meminta faktur pajak?",
+    "input": "",
+    "output": "Anda wajib menyertakan NPWP dan mengajukan faktur pajak maksimal 7 hari setelah pesanan selesai. Sementara invoice bisa diunduh langsung di detail pesanan."
+  },
+  {
+    "kb_id": "KB033",
+    "kategori": "Pembayaran",
+    "judul": "Invoice dan faktur pajak",
+    "instruction": "Kak, faktur pembelian atau invoice bisa diambil di mana ya?",
+    "input": "",
+    "output": "Invoice dapat langsung diunduh di bagian detail pesanan. Jika Anda membutuhkan faktur pajak, ajukan maksimal 7 hari setelah pesanan selesai dengan menyertakan NPWP."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "Bagaimana cara membayar pesanan lewat minimarket?",
+    "input": "",
+    "output": "Pilih metode 'Gerai Retail' saat checkout, lalu tunjukkan kode pembayaran kepada kasir minimarket. Perlu diperhatikan terdapat biaya admin sebesar Rp2.500."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "Min, bisa bayar di Indomaret/Alfamart nggak? Ada biaya adminnya?",
+    "input": "",
+    "output": "Pilih Gerai Retail saat checkout, lalu tunjukkan kode pembayaran di kasir. Biaya adminnya Rp2.500."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "pembayaran lewat minimarket",
+    "input": "",
+    "output": "Pilih Gerai Retail saat checkout, tunjukkan kode pembayaran di kasir. Biaya admin Rp2.500."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "Berapa biaya admin untuk pembayaran melalui gerai retail atau minimarket?",
+    "input": "",
+    "output": "Biaya admin untuk pembayaran lewat Gerai Retail di minimarket adalah Rp2.500."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "Apa yang harus ditunjukkan ke kasir saat bayar lewat minimarket?",
+    "input": "",
+    "output": "Setelah memilih Gerai Retail saat checkout, tunjukkan kode pembayaran kepada kasir. Terdapat biaya admin Rp2.500."
+  },
+  {
+    "kb_id": "KB034",
+    "kategori": "Pembayaran",
+    "judul": "Pembayaran lewat minimarket",
+    "instruction": "Kak, kalau nggak punya rekening mau bayar tunai di kasir retail gimana caranya?",
+    "input": "",
+    "output": "Saat checkout, pilih opsi Gerai Retail lalu tunjukkan kode pembayaran di kasir. Biaya admin untuk metode ini sebesar Rp2.500."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "Dari mana asal saldo dompet toko dan apakah bisa ditarik ke rekening bank?",
+    "input": "",
+    "output": "Saldo dompet toko berasal dari refund dan cashback. Saldo ini dapat digunakan untuk pembayaran, namun tidak dapat ditarik ke rekening."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "Min, saldo dompet toko bisa dicairkan ke rekening nggak?",
+    "input": "",
+    "output": "Tidak bisa. Saldo dompet berasal dari refund dan cashback, hanya dapat dipakai untuk pembayaran dan tidak bisa ditarik ke rekening."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "saldo dompet toko",
+    "input": "",
+    "output": "Saldo dompet berasal dari refund dan cashback, dapat dipakai untuk pembayaran tetapi tidak bisa ditarik ke rekening."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "Saldo dompet toko bisa digunakan untuk apa saja?",
+    "input": "",
+    "output": "Saldo dompet yang berasal dari refund dan cashback dapat dipakai untuk pembayaran, tetapi tidak bisa ditarik ke rekening bank."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "Kenapa ada saldo di dompet toko saya?",
+    "input": "",
+    "output": "Saldo dompet toko berasal dari dana refund dan cashback, dan dapat Anda gunakan untuk pembayaran belanja."
+  },
+  {
+    "kb_id": "KB035",
+    "kategori": "Pembayaran",
+    "judul": "Saldo dompet toko",
+    "instruction": "Kak, mau transfer saldo dompet ke bank saya gimana caranya?",
+    "input": "",
+    "output": "Mohon maaf, saldo dompet toko tidak bisa ditarik ke rekening. Saldo yang berasal dari refund dan cashback ini dapat digunakan untuk pembayaran."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "Apa syarat untuk mendapatkan gratis ongkos kirim?",
+    "input": "",
+    "output": "Gratis ongkir berlaku untuk belanja minimal Rp150.000 dengan tujuan wilayah Pulau Jawa, dengan maksimal potongan sebesar Rp20.000."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "Min, minimal belanja berapa biar dapet free ongkir?",
+    "input": "",
+    "output": "Minimal belanja Rp150.000 untuk pengiriman ke wilayah Pulau Jawa, dengan potongan maksimal Rp20.000."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "syarat gratis ongkir",
+    "input": "",
+    "output": "Gratis ongkir berlaku untuk belanja minimal Rp150.000 ke wilayah Pulau Jawa, maksimal potongan Rp20.000."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "Berapa maksimal potongan dari promo gratis ongkir?",
+    "input": "",
+    "output": "Maksimal potongan gratis ongkir adalah Rp20.000, berlaku untuk belanja minimal Rp150.000 ke wilayah Pulau Jawa."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "Apakah gratis ongkir berlaku untuk pengiriman ke luar Pulau Jawa?",
+    "input": "",
+    "output": "Tidak, gratis ongkir berlaku untuk tujuan wilayah Pulau Jawa dengan minimal belanja Rp150.000 dan maksimal potongan Rp20.000."
+  },
+  {
+    "kb_id": "KB036",
+    "kategori": "Pengiriman",
+    "judul": "Ongkos kirim gratis",
+    "instruction": "Kalau belanja Rp150.000 ke Bandung tapi ongkirnya Rp30.000, apakah jadi nol?",
+    "input": "",
+    "output": "Tidak nol, karena maksimal potongan gratis ongkir adalah Rp20.000 untuk belanja minimal Rp150.000 ke wilayah Pulau Jawa."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "Kurir pengiriman apa saja yang tersedia?",
+    "input": "",
+    "output": "Kurir mitra yang tersedia adalah JNE, J&T, SiCepat, AnterAja, serta kurir instan Gojek dan Grab untuk area tertentu."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "Pakai ekspedisi apa aja nih pengirimannya?",
+    "input": "",
+    "output": "Kami bermitra dengan JNE, J&T, SiCepat, AnterAja, dan juga tersedia kurir instan Gojek serta Grab untuk area tertentu."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "kurir yang tersedia",
+    "input": "",
+    "output": "Kurir mitra: JNE, J&T, SiCepat, AnterAja, dan kurir instan Gojek serta Grab untuk area tertentu."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "Apakah bisa kirim pakai Gojek atau Grab?",
+    "input": "",
+    "output": "Ya, kurir instan Gojek dan Grab tersedia untuk area tertentu. Selain itu ada juga JNE, J&T, SiCepat, dan AnterAja."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "Apakah JNE dan J&T tersedia sebagai pilihan pengiriman?",
+    "input": "",
+    "output": "Ya, JNE dan J&T tersedia bersama SiCepat, AnterAja, serta kurir instan Gojek dan Grab untuk area tertentu."
+  },
+  {
+    "kb_id": "KB037",
+    "kategori": "Pengiriman",
+    "judul": "Kurir yang tersedia",
+    "instruction": "Min, ekspedisi SiCepat atau AnterAja ada nggak?",
+    "input": "",
+    "output": "Ada, keduanya termasuk kurir mitra kami bersama JNE, J&T, serta kurir instan Gojek dan Grab untuk area tertentu."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "Apakah melayani pengiriman ke luar negeri?",
+    "input": "",
+    "output": "Saat ini pengiriman hanya melayani tujuan dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "Min, bisa kirim paket ke Malaysia atau Singapura nggak?",
+    "input": "",
+    "output": "Mohon maaf, saat ini kami hanya melayani pengiriman untuk tujuan dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "pengiriman luar negeri",
+    "input": "",
+    "output": "Saat ini pengiriman hanya melayani tujuan dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "Apakah pesanan bisa dikirim ke alamat internasional?",
+    "input": "",
+    "output": "Belum bisa. Saat ini pengiriman hanya tersedia untuk tujuan di dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "Kak, mau order buat dikirim ke saudara di luar negeri apakah bisa?",
+    "input": "",
+    "output": "Maaf, saat ini layanan pengiriman kami hanya mencakup tujuan di dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB038",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman ke luar negeri",
+    "instruction": "Wilayah jangkauan pengiriman sampai mana saja?",
+    "input": "",
+    "output": "Saat ini pengiriman hanya melayani alamat tujuan dalam wilayah Indonesia."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "Apa yang harus saya lakukan jika paket diterima dalam keadaan rusak?",
+    "input": "",
+    "output": "Silakan foto dan rekam video saat membuka paket, lalu ajukan komplain maksimal 2x24 jam setelah paket diterima."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "Min, barang yang sampai penyok dan rusak nih, harus gimana?",
+    "input": "",
+    "output": "Mohon foto dan rekam video saat membuka paket sebagai bukti, kemudian ajukan komplain maksimal 2x24 jam setelah paket diterima."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "paket rusak saat diterima",
+    "input": "",
+    "output": "Foto dan rekam video saat membuka paket, lalu ajukan komplain maksimal 2x24 jam setelah diterima."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "Berapa batas waktu komplain jika paket rusak saat diterima?",
+    "input": "",
+    "output": "Komplain paket rusak harus diajukan maksimal 2x24 jam setelah diterima, disertai foto dan video saat membuka paket."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "Bukti apa yang diperlukan saat mengajukan komplain paket rusak?",
+    "input": "",
+    "output": "Anda perlu melampirkan foto dan rekaman video saat membuka paket, serta mengajukan komplain maksimal 2x24 jam setelah diterima."
+  },
+  {
+    "kb_id": "KB039",
+    "kategori": "Pengiriman",
+    "judul": "Paket rusak saat diterima",
+    "instruction": "Kak, kardus paketnya sobek pas sampai, langkah klaimnya gimana?",
+    "input": "",
+    "output": "Segera foto dan rekam video ketika membuka paket, lalu ajukan komplain maksimal dalam waktu 2x24 jam setelah paket diterima."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "Mengapa nomor resi saya belum bisa dilacak?",
+    "input": "",
+    "output": "Resi baru akan aktif 12-24 jam setelah barang diserahkan ke kurir. Jika lebih dari waktu tersebut masih belum bisa dilacak, silakan hubungi Customer Service."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "Min, resinya nggak ditemukan pas saya cek tracking, kenapa ya?",
+    "input": "",
+    "output": "Nomor resi biasanya baru aktif dalam 12-24 jam setelah barang diserahkan ke kurir. Bila lewat 24 jam belum aktif juga, silakan hubungi CS."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "resi tidak bisa dilacak",
+    "input": "",
+    "output": "Resi baru aktif 12-24 jam setelah barang diserahkan ke kurir. Jika lebih dari itu, hubungi CS."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "Berapa lama waktu yang dibutuhkan hingga nomor resi aktif?",
+    "input": "",
+    "output": "Resi baru aktif sekitar 12-24 jam setelah paket diserahkan ke kurir. Jika lebih dari itu tetap tidak bisa dilacak, hubungi CS."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "Sudah lebih dari 24 jam tapi resi tetap error tidak bisa dicek, harus apa?",
+    "input": "",
+    "output": "Jika sudah lebih dari 12-24 jam sejak barang diserahkan ke kurir dan resi masih belum bisa dilacak, silakan hubungi Customer Service."
+  },
+  {
+    "kb_id": "KB040",
+    "kategori": "Pengiriman",
+    "judul": "Resi tidak bisa dilacak",
+    "instruction": "Kak, kok nomor resi saya belum terdeteksi di kurir?",
+    "input": "",
+    "output": "Tenang, nomor resi memerlukan waktu 12-24 jam untuk aktif setelah diserahkan ke kurir. Jika melewati waktu tersebut, silakan hubungi CS."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "Bagaimana pengiriman untuk barang berukuran besar atau berat?",
+    "input": "",
+    "output": "Barang dengan berat di atas 30 kg akan dikirim melalui layanan kargo dengan estimasi 5-10 hari kerja dan tarif per kilogram."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "Min, kalau beli barang berat di atas 30 kg pengirimannya pakai apa?",
+    "input": "",
+    "output": "Barang di atas 30 kg dikirim menggunakan kargo. Estimasinya 5-10 hari kerja dengan tarif dihitung per kilogram."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "pengiriman barang berat kargo",
+    "input": "",
+    "output": "Barang di atas 30 kg dikirim via kargo dengan estimasi 5-10 hari kerja dan tarif per kilogram."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "Berapa estimasi waktu kirim menggunakan kargo untuk barang di atas 30 kg?",
+    "input": "",
+    "output": "Estimasi pengiriman kargo untuk barang di atas 30 kg adalah 5-10 hari kerja, dengan tarif dihitung per kilogram."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "Batas berat barang yang wajib dikirim via kargo berapa kg?",
+    "input": "",
+    "output": "Barang dengan berat di atas 30 kg dikirim melalui kargo dengan estimasi 5-10 hari kerja dan tarif per kilogram."
+  },
+  {
+    "kb_id": "KB041",
+    "kategori": "Pengiriman",
+    "judul": "Pengiriman barang berat",
+    "instruction": "Bagaimana perhitungan tarif ongkos kirim kargo?",
+    "input": "",
+    "output": "Untuk barang di atas 30 kg yang dikirim via kargo, tarif dihitung per kilogram dengan estimasi pengiriman 5-10 hari kerja."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "Bagaimana jika barang yang saya terima tidak sesuai pesanan atau salah kirim?",
+    "input": "",
+    "output": "Jika barang yang dikirim tidak sesuai pesanan, ongkos kirim retur akan ditanggung oleh toko. Silakan ajukan komplain dengan melampirkan foto barang dan label paket."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "Min, barang yang dateng salah nih nggak sesuai yang saya pesan! Ongkir balikinnya siapa yang bayar?",
+    "input": "",
+    "output": "Kalau salah kirim, ongkos retur ditanggung oleh toko. Silakan ajukan dengan menyertakan foto barang dan label paket."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "salah kirim barang",
+    "input": "",
+    "output": "Jika barang tidak sesuai pesanan, ongkos retur ditanggung toko. Ajukan dengan foto barang dan label paket."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "Siapa yang menanggung biaya kirim retur bila terjadi salah kirim?",
+    "input": "",
+    "output": "Ongkos retur untuk kasus salah kirim atau barang tidak sesuai pesanan sepenuhnya ditanggung oleh toko. Ajukan dengan foto barang dan label paket."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "Apa bukti yang harus dikirim jika menerima barang salah kirim?",
+    "input": "",
+    "output": "Lampirkan foto barang yang diterima dan foto label paket saat mengajukan laporan salah kirim. Ongkos retur akan ditanggung toko."
+  },
+  {
+    "kb_id": "KB042",
+    "kategori": "Pengembalian",
+    "judul": "Salah kirim barang",
+    "instruction": "Kak, saya pesan varian A tapi yang datang varian B, gimana cara ngurusnya?",
+    "input": "",
+    "output": "Silakan ajukan komplain salah kirim dengan melampirkan foto barang dan label paket. Ongkos retur akan ditanggung oleh toko."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "Apakah saya bisa menukar ukuran atau warna barang yang sudah dibeli?",
+    "input": "",
+    "output": "Penukaran ukuran atau warna dapat dilakukan satu kali, selama stok masih tersedia, dalam batas waktu 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "Min, baju yang saya beli kekecilan, bisa tukar size nggak?",
+    "input": "",
+    "output": "Bisa, penukaran ukuran atau warna dapat dilakukan sekali dalam waktu 7 hari setelah barang diterima, selama stok masih tersedia."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "tukar ukuran atau warna",
+    "input": "",
+    "output": "Penukaran ukuran atau warna dapat dilakukan sekali, selama stok tersedia, dalam 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "Berapa kali penukaran ukuran atau warna diperbolehkan?",
+    "input": "",
+    "output": "Penukaran ukuran atau warna hanya dapat dilakukan satu kali, selama stok tersedia, dan maksimal 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "Sampai kapan batas waktu pengajuan tukar warna atau ukuran?",
+    "input": "",
+    "output": "Batas waktunya adalah 7 hari setelah barang diterima. Penukaran hanya bisa dilakukan satu kali selama stok tersedia."
+  },
+  {
+    "kb_id": "KB043",
+    "kategori": "Pengembalian",
+    "judul": "Tukar ukuran atau warna",
+    "instruction": "Kalau stok ukuran pengganti habis apakah tetap bisa tukar?",
+    "input": "",
+    "output": "Penukaran ukuran atau warna hanya dapat dilakukan selama stok tersedia, maksimal satu kali dalam 7 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "Bagaimana cara memantau status pengajuan retur saya?",
+    "input": "",
+    "output": "Anda dapat memantau status retur di menu Pesanan Saya > Retur. Tim kami akan meninjau pengajuan dalam 2 hari kerja."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "Min, saya udah ajuin retur, ngecek progresnya di mana ya?",
+    "input": "",
+    "output": "Silakan pantau melalui menu Pesanan Saya > Retur. Pengajuan akan ditinjau tim dalam 2 hari kerja."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "cek status retur",
+    "input": "",
+    "output": "Pantau status di Pesanan Saya > Retur. Tim meninjau pengajuan dalam 2 hari kerja."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "Berapa lama tim meninjau pengajuan retur barang?",
+    "input": "",
+    "output": "Tim akan meninjau pengajuan retur dalam 2 hari kerja. Statusnya dapat dipantau di Pesanan Saya > Retur."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "Di menu mana saya bisa melihat apakah retur disetujui atau belum?",
+    "input": "",
+    "output": "Anda bisa melihatnya di menu Pesanan Saya > Retur. Proses peninjauan oleh tim memerlukan waktu 2 hari kerja."
+  },
+  {
+    "kb_id": "KB044",
+    "kategori": "Pengembalian",
+    "judul": "Status pengajuan retur",
+    "instruction": "Kak, pengajuan retur saya belum ada kabar, normalnya ditinjau berapa hari?",
+    "input": "",
+    "output": "Normalnya tim meninjau pengajuan retur dalam 2 hari kerja. Anda dapat memantau statusnya secara berkala di Pesanan Saya > Retur."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "Apakah barang rusak dengan harga murah harus dikirim balik untuk mendapatkan refund?",
+    "input": "",
+    "output": "Untuk barang murah dengan harga di bawah Rp50.000 yang mengalami kerusakan, refund dapat diberikan tanpa perlu mengembalikan barang."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "Min, barang yang saya beli harganya 30 ribu terus rusak, wajib diretur balik nggak?",
+    "input": "",
+    "output": "Untuk barang rusak di bawah Rp50.000, refund dapat diberikan tanpa harus mengembalikan barangnya."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "refund tanpa retur barang",
+    "input": "",
+    "output": "Untuk barang murah di bawah Rp50.000 yang rusak, refund dapat diberikan tanpa mengembalikan barang."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "Berapa batas harga barang rusak yang bisa refund tanpa retur?",
+    "input": "",
+    "output": "Barang rusak dengan harga di bawah Rp50.000 bisa mendapatkan refund tanpa perlu dikembalikan."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "Benarkah tidak semua barang rusak wajib diretur untuk refund?",
+    "input": "",
+    "output": "Ya, khusus untuk barang murah di bawah Rp50.000 yang rusak, refund dapat diberikan tanpa mengembalikan barang."
+  },
+  {
+    "kb_id": "KB045",
+    "kategori": "Pengembalian",
+    "judul": "Refund tanpa retur barang",
+    "instruction": "Kalau barang di bawah 50 ribu rusak pas diterima, bisa langsung refund tanpa kirim balik?",
+    "input": "",
+    "output": "Ya, refund dapat diberikan tanpa mengembalikan barang untuk barang murah di bawah Rp50.000 yang rusak."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "Bagaimana jika produk mengalami kerusakan setelah garansi toko habis?",
+    "input": "",
+    "output": "Setelah masa garansi toko berakhir, produk dapat diservis di pusat servis resmi merek dengan biaya sendiri."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "Min, garansi toko barang saya udah lewat nih, masih bisa diservis di mana?",
+    "input": "",
+    "output": "Setelah garansi toko habis, Anda bisa membawa produk ke pusat servis resmi merek dengan biaya sendiri."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "garansi servis resmi",
+    "input": "",
+    "output": "Setelah garansi toko berakhir, produk dapat diservis di pusat servis resmi merek dengan biaya sendiri."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "Apakah biaya servis resmi setelah garansi toko habis ditanggung toko?",
+    "input": "",
+    "output": "Tidak. Setelah garansi toko berakhir, servis di pusat servis resmi merek dilakukan dengan biaya sendiri."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "Kalau masa garansi toko sudah selesai, ke mana harus servis?",
+    "input": "",
+    "output": "Silakan kunjungi pusat servis resmi merek produk tersebut dengan biaya perbaikan ditanggung sendiri."
+  },
+  {
+    "kb_id": "KB046",
+    "kategori": "Garansi",
+    "judul": "Garansi servis resmi",
+    "instruction": "Kak, masih bisa klaim ke toko nggak kalau garansi tokonya sudah lewat?",
+    "input": "",
+    "output": "Setelah garansi toko berakhir, perbaikan dapat dilakukan di pusat servis resmi merek dengan biaya sendiri."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "Berapa lama masa garansi untuk baterai perangkat?",
+    "input": "",
+    "output": "Baterai perangkat memiliki masa garansi selama 6 bulan. Perlu dicatat bahwa penurunan kapasitas wajar akibat pemakaian tidak termasuk sebagai cacat."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "Min, kalau baterai cepet drop karena pemakaian masuk garansi nggak?",
+    "input": "",
+    "output": "Garansi baterai berlaku 6 bulan, namun penurunan kapasitas wajar akibat pemakaian tidak termasuk cacat."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "garansi baterai perangkat",
+    "input": "",
+    "output": "Baterai perangkat bergaransi 6 bulan, dan penurunan kapasitas wajar akibat pemakaian tidak termasuk cacat."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "Apakah garansi baterai sama lamanya dengan garansi perangkat?",
+    "input": "",
+    "output": "Untuk baterai perangkat, masa garansinya adalah 6 bulan, dan penurunan kapasitas wajar akibat pemakaian tidak termasuk dalam kategori cacat."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "Baterai HP/perangkat garansinya berapa bulan?",
+    "input": "",
+    "output": "Baterai perangkat bergaransi selama 6 bulan. Penurunan kapasitas yang wajar akibat pemakaian tidak dianggap cacat."
+  },
+  {
+    "kb_id": "KB047",
+    "kategori": "Garansi",
+    "judul": "Garansi baterai",
+    "instruction": "Apa yang dikecualikan dari garansi baterai?",
+    "input": "",
+    "output": "Penurunan kapasitas wajar akibat pemakaian tidak termasuk cacat dalam garansi baterai 6 bulan."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "Bagaimana jika saya kehilangan invoice untuk keperluan garansi?",
+    "input": "",
+    "output": "Invoice pengganti dapat diunduh ulang kapan saja dari riwayat pesanan selama akun Anda masih aktif."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "Min, nota/invoice pembelian saya hilang nih, masih bisa dapet lagi nggak?",
+    "input": "",
+    "output": "Bisa. Anda dapat mengunduh ulang invoice pengganti dari riwayat pesanan kapan saja selama akun masih aktif."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "invoice hilang download ulang",
+    "input": "",
+    "output": "Invoice pengganti dapat diunduh ulang dari riwayat pesanan kapan saja selama akun aktif."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "Di mana saya bisa mengunduh ulang invoice yang hilang?",
+    "input": "",
+    "output": "Invoice pengganti dapat diunduh ulang melalui riwayat pesanan kapan saja selama akun Anda masih aktif."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "Apakah ada batas waktu untuk download ulang invoice?",
+    "input": "",
+    "output": "Tidak ada batas waktu khusus; invoice pengganti dapat diunduh ulang dari riwayat pesanan kapan saja selama akun aktif."
+  },
+  {
+    "kb_id": "KB048",
+    "kategori": "Garansi",
+    "judul": "Kehilangan invoice",
+    "instruction": "Kak, mau klaim garansi tapi invoice aslinya hilang, solusinya gimana?",
+    "input": "",
+    "output": "Tidak masalah, Anda bisa mengunduh ulang invoice pengganti langsung dari riwayat pesanan selama akun masih aktif."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "Kapan jadwal flash sale berlangsung dan berapa lama batas pembayarannya?",
+    "input": "",
+    "output": "Flash sale berlangsung setiap hari pada pukul 12.00 dan 20.00 WIB dengan kuota terbatas. Pembayaran wajib diselesaikan dalam waktu 30 menit."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "Min, flash sale mulai jam berapa aja sih tiap hari?",
+    "input": "",
+    "output": "Flash sale diadakan setiap hari jam 12.00 dan 20.00 WIB dengan kuota terbatas. Kalau berhasil checkout, wajib bayar dalam 30 menit ya."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "jadwal flash sale",
+    "input": "",
+    "output": "Flash sale berlangsung setiap hari pukul 12.00 dan 20.00 WIB dengan kuota terbatas, pembayaran wajib dalam 30 menit."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "Berapa lama batas waktu bayar untuk pesanan flash sale?",
+    "input": "",
+    "output": "Untuk pembelian flash sale, pembayaran wajib diselesaikan dalam 30 menit. Flash sale sendiri berlangsung setiap hari pukul 12.00 dan 20.00 WIB dengan kuota terbatas."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "Apakah flash sale diadakan setiap hari?",
+    "input": "",
+    "output": "Ya, flash sale berlangsung setiap hari pukul 12.00 dan 20.00 WIB dengan kuota terbatas, dan pembayaran wajib dalam 30 menit."
+  },
+  {
+    "kb_id": "KB049",
+    "kategori": "Promo",
+    "judul": "Flash sale",
+    "instruction": "Kenapa pesanan flash sale saya lebih cepat batal kalau belum dibayar?",
+    "input": "",
+    "output": "Karena pada promo flash sale yang berlangsung setiap hari pukul 12.00 dan 20.00 WIB (kuota terbatas), pembayaran wajib diselesaikan dalam 30 menit."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "Mengapa voucher saya tidak bisa digunakan saat checkout?",
+    "input": "",
+    "output": "Silakan periksa kembali minimal belanja, kategori produk, dan masa berlaku voucher. Selain itu, beberapa voucher tertentu hanya berlaku untuk pengguna baru."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "Min, kode vouchernya error nggak mau kepakai nih, kenapa ya?",
+    "input": "",
+    "output": "Coba cek minimal belanja, kategori produk yang dibeli, dan masa berlaku voucher. Perhatikan juga ada voucher tertentu yang khusus pengguna baru."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "voucher tidak bisa dipakai",
+    "input": "",
+    "output": "Periksa minimal belanja, kategori produk, dan masa berlaku voucher. Voucher tertentu hanya untuk pengguna baru."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "Apa saja hal yang perlu dicek jika kupon promo gagal diterapkan?",
+    "input": "",
+    "output": "Hal yang perlu diperiksa adalah syarat minimal belanja, kategori produk, masa berlaku voucher, serta apakah voucher tersebut hanya untuk pengguna baru."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "Kenapa saya tidak bisa memakai voucher pengguna baru?",
+    "input": "",
+    "output": "Voucher tertentu memang hanya diperuntukkan bagi pengguna baru. Pastikan juga Anda memeriksa minimal belanja, kategori produk, dan masa berlakunya."
+  },
+  {
+    "kb_id": "KB050",
+    "kategori": "Promo",
+    "judul": "Voucher tidak bisa dipakai",
+    "instruction": "Kak, saya udah masukin kode diskon tapi kok ditolak?",
+    "input": "",
+    "output": "Pastikan Anda sudah memenuhi syarat minimal belanja, kategori produk sesuai, dan masa berlaku voucher belum habis. Beberapa voucher juga hanya khusus pengguna baru."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "Kapan cashback akan masuk dan berapa batas maksimalnya?",
+    "input": "",
+    "output": "Cashback akan dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai, dengan batas maksimal Rp50.000 per transaksi."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "Min, cashback saya kok belum masuk ke saldo dompet ya?",
+    "input": "",
+    "output": "Cashback dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai, dengan batas Rp50.000 per transaksi."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "info cashback",
+    "input": "",
+    "output": "Cashback dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai, dengan batas Rp50.000 per transaksi."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "Berapa maksimal cashback yang bisa didapat dalam satu transaksi?",
+    "input": "",
+    "output": "Batas cashback adalah Rp50.000 per transaksi, dan akan dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "Ke mana dana cashback dikirimkan setelah pesanan selesai?",
+    "input": "",
+    "output": "Cashback dikreditkan ke saldo dompet toko maksimal 3 hari setelah pesanan selesai, hingga batas Rp50.000 per transaksi."
+  },
+  {
+    "kb_id": "KB051",
+    "kategori": "Promo",
+    "judul": "Cashback",
+    "instruction": "Cashback dihitung cair setelah bayar atau setelah pesanan selesai?",
+    "input": "",
+    "output": "Cashback dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai, dengan maksimal Rp50.000 per transaksi."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "Bagaimana cara kerja program kode referral?",
+    "input": "",
+    "output": "Ajak teman mendaftar menggunakan kode referral Anda. Keduanya akan mendapatkan voucher Rp25.000 setelah teman menyelesaikan transaksi pertama."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "Min, kalau ajak temen daftar pakai kode referral dapet apa ya?",
+    "input": "",
+    "output": "Anda dan teman Anda masing-masing akan mendapatkan voucher Rp25.000 setelah teman tersebut menyelesaikan transaksi pertama."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "kode referral",
+    "input": "",
+    "output": "Ajak teman daftar dengan kode referral. Keduanya mendapat voucher Rp25.000 setelah teman menyelesaikan transaksi pertama."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "Kapan voucher referral Rp25.000 diberikan?",
+    "input": "",
+    "output": "Voucher Rp25.000 untuk Anda dan teman Anda diberikan setelah teman menyelesaikan transaksi pertamanya."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "Berapa nilai hadiah dari mengajak teman lewat kode referral?",
+    "input": "",
+    "output": "Keduanya (Anda dan teman yang diajak) akan mendapat voucher senilai Rp25.000 setelah teman menyelesaikan transaksi pertama."
+  },
+  {
+    "kb_id": "KB052",
+    "kategori": "Promo",
+    "judul": "Kode referral",
+    "instruction": "Kak, teman saya sudah daftar pakai kode saya tapi kok vouchernya belum dapat?",
+    "input": "",
+    "output": "Voucher Rp25.000 untuk Anda dan teman baru akan diberikan setelah teman tersebut menyelesaikan transaksi pertama."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "Apa saja level member yang tersedia dan bagaimana cara menentukannya?",
+    "input": "",
+    "output": "Level member terdiri dari Silver, Gold, dan Platinum. Level ditentukan berdasarkan total belanja selama 6 bulan terakhir; semakin tinggi levelnya, semakin besar diskon ongkir yang didapat."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "Min, gimana cara naik ke level Gold atau Platinum?",
+    "input": "",
+    "output": "Level Silver, Gold, dan Platinum ditentukan dari total belanja 6 bulan terakhir. Makin tinggi level Anda, makin besar diskon ongkirnya."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "level member",
+    "input": "",
+    "output": "Level Silver, Gold, dan Platinum ditentukan dari total belanja 6 bulan terakhir, makin tinggi levelnya makin besar diskon ongkir."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "Apa keuntungan memiliki level member yang lebih tinggi?",
+    "input": "",
+    "output": "Semakin tinggi level member (Silver, Gold, Platinum), semakin besar diskon ongkir yang akan didapatkan. Penentuannya berdasarkan total belanja 6 bulan terakhir."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "Periode belanja berapa lama yang dihitung untuk penentuan level member?",
+    "input": "",
+    "output": "Penentuan level Silver, Gold, dan Platinum dihitung dari total belanja selama 6 bulan terakhir."
+  },
+  {
+    "kb_id": "KB053",
+    "kategori": "Promo",
+    "judul": "Level member",
+    "instruction": "Tingkatan keanggotaan apa saja yang ada di toko ini?",
+    "input": "",
+    "output": "Tersedia tiga tingkatan member, yaitu Silver, Gold, dan Platinum, yang ditentukan dari total belanja 6 bulan terakhir dengan keuntungan diskon ongkir yang lebih besar di level lebih tinggi."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "Melalui kontak apa saja saya bisa menghubungi Customer Service?",
+    "input": "",
+    "output": "Anda dapat menghubungi Customer Service melalui live chat di aplikasi, email ke cs@tokocontoh.id, atau telepon ke 1500-123 pada jam operasional."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "Min, nomor telepon sama email CS apa ya?",
+    "input": "",
+    "output": "Anda bisa menghubungi CS lewat email cs@tokocontoh.id, telepon 1500-123, atau live chat di aplikasi pada jam operasional."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "kontak cs",
+    "input": "",
+    "output": "Hubungi CS lewat live chat di aplikasi, email cs@tokocontoh.id, atau telepon 1500-123 pada jam operasional."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "Apa alamat email resmi Customer Service?",
+    "input": "",
+    "output": "Alamat email resmi CS adalah cs@tokocontoh.id. Selain itu, Anda juga bisa menghubungi lewat live chat di aplikasi atau telepon 1500-123 pada jam operasional."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "Apakah saya bisa menelepon Customer Service langsung?",
+    "input": "",
+    "output": "Ya, Anda dapat menghubungi CS melalui telepon di nomor 1500-123 pada jam operasional, atau lewat live chat di aplikasi dan email cs@tokocontoh.id."
+  },
+  {
+    "kb_id": "KB054",
+    "kategori": "Layanan",
+    "judul": "Kontak CS",
+    "instruction": "Kak, mau komplain ke CS lewat mana aja jalurnya?",
+    "input": "",
+    "output": "Silakan hubungi CS melalui live chat di aplikasi, email cs@tokocontoh.id, atau telepon 1500-123 selama jam operasional."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "Bagaimana cara mendaftar menjadi penjual di platform ini?",
+    "input": "",
+    "output": "Anda dapat mendaftar sebagai penjual melalui menu 'Buka Toko', mengunggah KTP serta NPWP (opsional). Proses verifikasi memakan waktu 1-3 hari kerja."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "Min, saya mau jualan di sini, syarat dan cara daftarnya gimana?",
+    "input": "",
+    "output": "Daftar lewat menu Buka Toko, unggah KTP (NPWP bersifat opsional), lalu tunggu verifikasi sekitar 1-3 hari kerja."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "cara jadi penjual",
+    "input": "",
+    "output": "Daftar penjual lewat menu Buka Toko, unggah KTP dan NPWP opsional, verifikasi memakan waktu 1-3 hari kerja."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "Apakah wajib melampirkan NPWP saat membuka toko?",
+    "input": "",
+    "output": "Tidak wajib. Saat mendaftar melalui menu Buka Toko, Anda perlu mengunggah KTP, sementara NPWP bersifat opsional. Proses verifikasi memakan waktu 1-3 hari kerja."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "Berapa lama proses verifikasi pendaftaran penjual?",
+    "input": "",
+    "output": "Verifikasi pendaftaran penjual membutuhkan waktu 1-3 hari kerja setelah mengunggah KTP dan NPWP (opsional) di menu Buka Toko."
+  },
+  {
+    "kb_id": "KB055",
+    "kategori": "Layanan",
+    "judul": "Menjadi penjual",
+    "instruction": "Dokumen apa saja yang dibutuhkan untuk buka toko?",
+    "input": "",
+    "output": "Cukup siapkan KTP dan NPWP (opsional), lalu daftar melalui menu Buka Toko. Verifikasi berlangsung 1-3 hari kerja."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "Berapa besaran komisi dan biaya layanan untuk penjual?",
+    "input": "",
+    "output": "Komisi platform berkisar antara 2-8% tergantung kategori produk, ditambah biaya layanan pembayaran sebesar 1,5%."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "Min, potongan admin untuk seller berapa persen ya?",
+    "input": "",
+    "output": "Komisi platform untuk penjual adalah 2-8% sesuai kategori, ditambah biaya layanan pembayaran 1,5%."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "komisi penjual",
+    "input": "",
+    "output": "Komisi platform 2-8% tergantung kategori, ditambah biaya layanan pembayaran 1,5%."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "Apakah selain komisi platform ada biaya layanan pembayaran lain untuk penjual?",
+    "input": "",
+    "output": "Ya, selain komisi platform sebesar 2-8% tergantung kategori, terdapat tambahan biaya layanan pembayaran sebesar 1,5%."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "Kenapa potongan komisi seller bisa berbeda antar produk?",
+    "input": "",
+    "output": "Karena komisi platform berkisar antara 2-8% tergantung kategori produk, ditambah biaya layanan pembayaran sebesar 1,5%."
+  },
+  {
+    "kb_id": "KB056",
+    "kategori": "Layanan",
+    "judul": "Komisi penjual",
+    "instruction": "Kalau mau jualan, biaya apa saja yang dikenakan platform?",
+    "input": "",
+    "output": "Platform mengenakan komisi 2-8% tergantung kategori produk serta biaya layanan pembayaran sebesar 1,5%."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "Bagaimana kebijakan privasi dan keamanan data pribadi saya?",
+    "input": "",
+    "output": "Data pribadi Anda hanya digunakan untuk memproses pesanan dan tidak dijual kepada pihak ketiga. Informasi selengkapnya dapat dibaca di Kebijakan Privasi."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "Min, data diri saya aman nggak? Dijual ke pihak luar nggak?",
+    "input": "",
+    "output": "Data pribadi Anda hanya dipakai untuk memproses pesanan dan tidak dijual ke pihak ketiga. Detail lengkap tersedia di Kebijakan Privasi."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "privasi data pribadi",
+    "input": "",
+    "output": "Data pribadi hanya dipakai untuk memproses pesanan dan tidak dijual ke pihak ketiga. Detail ada di Kebijakan Privasi."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "Untuk apa data pribadi pengguna digunakan?",
+    "input": "",
+    "output": "Data pribadi hanya digunakan untuk memproses pesanan dan tidak dijual ke pihak ketiga. Rincian lengkap ada di Kebijakan Privasi."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "Di mana saya dapat membaca aturan lengkap soal perlindungan data pribadi?",
+    "input": "",
+    "output": "Anda dapat membaca detailnya di halaman Kebijakan Privasi. Perlu diketahui bahwa data pribadi hanya dipakai untuk memproses pesanan dan tidak dijual ke pihak ketiga."
+  },
+  {
+    "kb_id": "KB057",
+    "kategori": "Layanan",
+    "judul": "Privasi data",
+    "instruction": "Apakah data pelanggan dibagikan untuk dijual ke pihak ketiga?",
+    "input": "",
+    "output": "Tidak. Data pribadi tidak dijual ke pihak ketiga dan hanya dipakai untuk memproses pesanan. Selengkapnya dapat dilihat di Kebijakan Privasi."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "Siapa yang dapat menulis ulasan produk dan kapan batas waktunya?",
+    "input": "",
+    "output": "Ulasan hanya dapat ditulis oleh pembeli yang pesanannya telah selesai, dalam jangka waktu 30 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "Min, kok saya nggak bisa ngasih review barang ya?",
+    "input": "",
+    "output": "Ulasan hanya dapat ditulis oleh pembeli yang pesanannya sudah berstatus selesai, maksimal dalam 30 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "syarat tulis ulasan produk",
+    "input": "",
+    "output": "Ulasan hanya dapat ditulis pembeli yang pesanannya selesai, dalam 30 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "Berapa lama batas waktu untuk memberikan ulasan setelah paket diterima?",
+    "input": "",
+    "output": "Batas waktu menulis ulasan adalah 30 hari setelah barang diterima, khusus bagi pembeli yang pesanannya sudah selesai."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "Apakah saya bisa menulis ulasan sebelum pesanan selesai?",
+    "input": "",
+    "output": "Tidak bisa. Ulasan hanya tersedia bagi pembeli yang pesanannya sudah selesai, dalam kurun waktu 30 hari setelah barang diterima."
+  },
+  {
+    "kb_id": "KB058",
+    "kategori": "Layanan",
+    "judul": "Ulasan produk",
+    "instruction": "Sudah lewat sebulan sejak barang sampai, masih bisa kasih ulasan nggak?",
+    "input": "",
+    "output": "Mohon maaf, tidak bisa. Ulasan hanya dapat ditulis dalam waktu 30 hari setelah barang diterima oleh pembeli yang pesanannya telah selesai."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "Aplikasi tidak bisa dibuka, bagaimana cara memperbaikinya?",
+    "input": "",
+    "output": "Silakan perbarui aplikasi ke versi terbaru, hapus cache, lalu mulai ulang (restart). Jika masalah masih berlanjut, instal ulang aplikasi."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "Min, aplikasi saya error terus nggak mau kebuka nih!",
+    "input": "",
+    "output": "Coba update aplikasi ke versi terbaru, bersihkan cache, lalu restart. Kalau masih gagal, silakan instal ulang aplikasi."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "aplikasi tidak bisa dibuka",
+    "input": "",
+    "output": "Perbarui aplikasi ke versi terbaru, hapus cache, lalu mulai ulang. Jika masih gagal, instal ulang aplikasi."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "Apa yang harus dilakukan kalau sudah hapus cache tapi aplikasi tetap gagal dibuka?",
+    "input": "",
+    "output": "Pastikan aplikasi sudah diperbarui ke versi terbaru dan sudah dimulai ulang. Jika masih gagal juga, silakan instal ulang aplikasi."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "Kenapa aplikasi saya sering force close atau macet?",
+    "input": "",
+    "output": "Anda dapat mengatasinya dengan memperbarui aplikasi ke versi terbaru, menghapus cache, lalu memulai ulang. Bila masih belum berhasil, instal ulang aplikasi."
+  },
+  {
+    "kb_id": "KB059",
+    "kategori": "Layanan",
+    "judul": "Aplikasi tidak bisa dibuka",
+    "instruction": "Langkah troubleshooting dasar saat aplikasi error apa saja?",
+    "input": "",
+    "output": "Langkah-langkahnya: perbarui aplikasi ke versi terbaru, hapus cache, mulai ulang perangkat/aplikasi, dan instal ulang aplikasi jika masih gagal."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "Bagaimana cara melaporkan penjual atau pembeli yang mencurigakan atau penipuan?",
+    "input": "",
+    "output": "Jika Anda menemukan penjual atau pembeli yang mencurigakan, segera laporkan melalui tombol 'Laporkan'. Jangan melakukan transaksi di luar aplikasi."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "Min, ada seller mencurigakan ngajak transaksi di luar aplikasi nih!",
+    "input": "",
+    "output": "Mohon jangan bertransaksi di luar aplikasi. Segera laporkan penjual tersebut melalui tombol 'Laporkan'."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "laporkan penipuan",
+    "input": "",
+    "output": "Jika ada penjual atau pembeli mencurigakan, laporkan lewat tombol Laporkan. Jangan transaksi di luar aplikasi."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "Apakah aman bertransaksi langsung di luar aplikasi dengan penjual?",
+    "input": "",
+    "output": "Tidak, jangan pernah melakukan transaksi di luar aplikasi. Jika ada penjual atau pembeli mencurigakan, laporkan lewat tombol 'Laporkan'."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "Di mana saya bisa melaporkan akun yang terindikasi melakukan penipuan?",
+    "input": "",
+    "output": "Gunakan tombol 'Laporkan' apabila menjumpai penjual atau pembeli yang mencurigakan, dan pastikan tidak melakukan transaksi di luar aplikasi."
+  },
+  {
+    "kb_id": "KB060",
+    "kategori": "Layanan",
+    "judul": "Melaporkan penipuan",
+    "instruction": "Kak, ada pembeli yang aneh banget dan kayak mau nipu, harus gimana?",
+    "input": "",
+    "output": "Segera laporkan akun tersebut melalui tombol 'Laporkan' dan jangan pernah melakukan transaksi di luar aplikasi."
+  }
+]

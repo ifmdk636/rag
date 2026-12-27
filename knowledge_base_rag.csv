@@ -1,0 +1,61 @@
+id,kategori,judul,konten
+KB001,Akun,Cara reset password,"Klik 'Lupa Password' di halaman login, masukkan email terdaftar, lalu buka tautan reset yang dikirim. Tautan berlaku 30 menit."
+KB002,Akun,Akun terkunci,Akun terkunci otomatis setelah 5 kali salah password. Tunggu 15 menit atau hubungi IT Helpdesk.
+KB003,Akun,Mengaktifkan verifikasi dua langkah,"Buka menu Profil > Keamanan, pilih Verifikasi Dua Langkah, lalu pindai kode QR dengan aplikasi authenticator."
+KB004,Pemesanan,Cara membuat pesanan,"Pilih produk, masukkan ke keranjang, isi alamat pengiriman, pilih kurir, lalu selesaikan pembayaran."
+KB005,Pemesanan,Membatalkan pesanan,Pesanan dapat dibatalkan selama berstatus Menunggu Pembayaran atau Diproses. Pesanan yang sudah Dikirim tidak dapat dibatalkan.
+KB006,Pemesanan,Mengubah alamat pengiriman,"Alamat hanya dapat diubah sebelum pesanan berstatus Dikemas, melalui menu Pesanan Saya > Ubah Alamat."
+KB007,Pembayaran,Metode pembayaran,"Tersedia transfer virtual account, e-wallet, QRIS, kartu kredit, dan bayar di tempat (COD)."
+KB008,Pembayaran,Batas waktu pembayaran,"Pembayaran harus diselesaikan dalam 24 jam. Jika lewat, pesanan dibatalkan otomatis."
+KB009,Pembayaran,Batas transaksi COD,COD hanya berlaku untuk pesanan dengan total maksimal Rp2.000.000.
+KB010,Pengiriman,Estimasi pengiriman,Reguler 2-4 hari kerja di Pulau Jawa dan 4-7 hari kerja di luar Jawa. Same day hanya untuk Jabodetabek.
+KB011,Pengiriman,Melacak paket,"Buka Pesanan Saya, pilih pesanan, lalu klik Lacak untuk melihat nomor resi dan posisi paket."
+KB012,Pengiriman,Paket belum diterima,"Jika status Terkirim tetapi paket belum diterima, laporkan ke Customer Service maksimal 2x24 jam."
+KB013,Pengembalian,Syarat retur barang,"Retur diajukan maksimal 7 hari setelah barang diterima, dengan video unboxing dan kemasan asli."
+KB014,Pengembalian,Produk yang tidak bisa diretur,"Makanan segar, produk digital, dan pakaian dalam tidak dapat diretur, kecuali salah kirim."
+KB015,Pengembalian,Lama proses refund,"Refund ke e-wallet 1-2 hari kerja, transfer bank 3-5 hari kerja, kartu kredit hingga 14 hari kerja."
+KB016,Garansi,Masa garansi elektronik,"Produk elektronik bergaransi toko 12 bulan untuk cacat pabrik, tidak termasuk kerusakan akibat air atau jatuh."
+KB017,Garansi,Cara klaim garansi,Ajukan lewat menu Bantuan > Klaim Garansi dengan melampirkan invoice dan foto kerusakan.
+KB018,Promo,Penggunaan voucher,Satu transaksi hanya bisa memakai satu voucher diskon dan satu voucher gratis ongkir.
+KB019,Promo,Program poin member,Setiap belanja Rp10.000 mendapat 1 poin. 1 poin senilai Rp100 dan hangus setelah 12 bulan.
+KB020,Layanan,Jam operasional CS,Customer Service tersedia setiap hari pukul 08.00-21.00 WIB melalui live chat dan email.
+KB021,Akun,Mengubah nomor telepon,Buka Profil > Data Diri > Ubah Nomor. Kode OTP dikirim ke nomor lama dan nomor baru untuk verifikasi.
+KB022,Akun,Menghapus akun,Penghapusan akun diajukan lewat Bantuan > Hapus Akun. Proses 14 hari dan hanya bisa jika tidak ada pesanan aktif atau saldo tertahan.
+KB023,Akun,Mengganti email terdaftar,"Email dapat diganti satu kali per 90 hari melalui Profil > Keamanan, dengan verifikasi tautan ke email baru."
+KB024,Akun,Login dengan Google,Pilih tombol Masuk dengan Google di halaman login. Akun otomatis dibuat jika email belum terdaftar.
+KB025,Akun,Notifikasi mencurigakan,"Jika ada login dari perangkat tak dikenal, segera ganti password dan aktifkan verifikasi dua langkah."
+KB026,Pemesanan,Pesanan tidak muncul,"Cek folder Menunggu Pembayaran dan email konfirmasi. Jika tetap tidak ada, hubungi CS dengan bukti pembayaran."
+KB027,Pemesanan,Pesanan sebagai dropshipper,Fitur dropship tersedia saat checkout. Isi nama dan nomor pengirim agar nama pembeli tidak tercantum di resi.
+KB028,Pemesanan,Pembelian dalam jumlah besar,"Pembelian grosir di atas 50 unit dapat meminta penawaran via email grosir@tokocontoh.id, respons 1x24 jam kerja."
+KB029,Pemesanan,Stok habis,"Produk bertanda Stok Habis dapat diberi pengingat lewat tombol Beritahu Saya, notifikasi dikirim saat stok tersedia."
+KB030,Pemesanan,Pre-order,"Produk pre-order dikirim sesuai estimasi pada halaman produk, umumnya 7-21 hari kerja setelah pembayaran."
+KB031,Pembayaran,Pembayaran gagal tapi saldo terpotong,"Dana otomatis kembali dalam 1-3 hari kerja. Jika belum kembali, kirim bukti mutasi ke CS."
+KB032,Pembayaran,Cicilan kartu kredit,"Cicilan 0% tenor 3, 6, dan 12 bulan tersedia untuk transaksi minimal Rp1.000.000 di bank mitra."
+KB033,Pembayaran,Invoice dan faktur pajak,Invoice dapat diunduh di detail pesanan. Faktur pajak diajukan maksimal 7 hari setelah pesanan selesai dengan menyertakan NPWP.
+KB034,Pembayaran,Pembayaran lewat minimarket,"Pilih Gerai Retail saat checkout, tunjukkan kode pembayaran di kasir. Biaya admin Rp2.500."
+KB035,Pembayaran,Saldo dompet toko,"Saldo dompet berasal dari refund dan cashback, dapat dipakai untuk pembayaran tetapi tidak bisa ditarik ke rekening."
+KB036,Pengiriman,Ongkos kirim gratis,"Gratis ongkir berlaku untuk belanja minimal Rp150.000 ke wilayah Pulau Jawa, maksimal potongan Rp20.000."
+KB037,Pengiriman,Kurir yang tersedia,"Kurir mitra: JNE, J&T, SiCepat, AnterAja, dan kurir instan Gojek serta Grab untuk area tertentu."
+KB038,Pengiriman,Pengiriman ke luar negeri,Saat ini pengiriman hanya melayani tujuan dalam wilayah Indonesia.
+KB039,Pengiriman,Paket rusak saat diterima,"Foto dan rekam video saat membuka paket, lalu ajukan komplain maksimal 2x24 jam setelah diterima."
+KB040,Pengiriman,Resi tidak bisa dilacak,"Resi baru aktif 12-24 jam setelah barang diserahkan ke kurir. Jika lebih dari itu, hubungi CS."
+KB041,Pengiriman,Pengiriman barang berat,Barang di atas 30 kg dikirim via kargo dengan estimasi 5-10 hari kerja dan tarif per kilogram.
+KB042,Pengembalian,Salah kirim barang,"Jika barang tidak sesuai pesanan, ongkos retur ditanggung toko. Ajukan dengan foto barang dan label paket."
+KB043,Pengembalian,Tukar ukuran atau warna,"Penukaran ukuran atau warna dapat dilakukan sekali, selama stok tersedia, dalam 7 hari setelah barang diterima."
+KB044,Pengembalian,Status pengajuan retur,Pantau status di Pesanan Saya > Retur. Tim meninjau pengajuan dalam 2 hari kerja.
+KB045,Pengembalian,Refund tanpa retur barang,"Untuk barang murah di bawah Rp50.000 yang rusak, refund dapat diberikan tanpa mengembalikan barang."
+KB046,Garansi,Garansi servis resmi,"Setelah garansi toko berakhir, produk dapat diservis di pusat servis resmi merek dengan biaya sendiri."
+KB047,Garansi,Garansi baterai,"Baterai perangkat bergaransi 6 bulan, dan penurunan kapasitas wajar akibat pemakaian tidak termasuk cacat."
+KB048,Garansi,Kehilangan invoice,Invoice pengganti dapat diunduh ulang dari riwayat pesanan kapan saja selama akun aktif.
+KB049,Promo,Flash sale,"Flash sale berlangsung setiap hari pukul 12.00 dan 20.00 WIB dengan kuota terbatas, pembayaran wajib dalam 30 menit."
+KB050,Promo,Voucher tidak bisa dipakai,"Periksa minimal belanja, kategori produk, dan masa berlaku voucher. Voucher tertentu hanya untuk pengguna baru."
+KB051,Promo,Cashback,"Cashback dikreditkan ke saldo dompet maksimal 3 hari setelah pesanan selesai, dengan batas Rp50.000 per transaksi."
+KB052,Promo,Kode referral,Ajak teman daftar dengan kode referral. Keduanya mendapat voucher Rp25.000 setelah teman menyelesaikan transaksi pertama.
+KB053,Promo,Level member,"Level Silver, Gold, dan Platinum ditentukan dari total belanja 6 bulan terakhir, makin tinggi levelnya makin besar diskon ongkir."
+KB054,Layanan,Kontak CS,"Hubungi CS lewat live chat di aplikasi, email cs@tokocontoh.id, atau telepon 1500-123 pada jam operasional."
+KB055,Layanan,Menjadi penjual,"Daftar penjual lewat menu Buka Toko, unggah KTP dan NPWP opsional, verifikasi memakan waktu 1-3 hari kerja."
+KB056,Layanan,Komisi penjual,"Komisi platform 2-8% tergantung kategori, ditambah biaya layanan pembayaran 1,5%."
+KB057,Layanan,Privasi data,Data pribadi hanya dipakai untuk memproses pesanan dan tidak dijual ke pihak ketiga. Detail ada di Kebijakan Privasi.
+KB058,Layanan,Ulasan produk,"Ulasan hanya dapat ditulis pembeli yang pesanannya selesai, dalam 30 hari setelah barang diterima."
+KB059,Layanan,Aplikasi tidak bisa dibuka,"Perbarui aplikasi ke versi terbaru, hapus cache, lalu mulai ulang. Jika masih gagal, instal ulang aplikasi."
+KB060,Layanan,Melaporkan penipuan,"Jika ada penjual atau pembeli mencurigakan, laporkan lewat tombol Laporkan. Jangan transaksi di luar aplikasi."
